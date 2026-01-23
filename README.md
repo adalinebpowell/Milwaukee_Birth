@@ -3,7 +3,7 @@
 ## Overview
 Self-directed dashboard project using Wisconsin DHS WISH birth data to explore how birth counts in Milwaukee change over time and differ across demographic groups.
 
-![Milwaukee Births Dashboard](images/milwaukee-births-dashboard.png)
+![Milwaukee Births Dashboard](images/dashboard.pdf)
 
 
 ## Research Question
