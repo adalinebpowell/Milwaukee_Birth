@@ -1,0 +1,86 @@
+Geography level,county,county_fips,year,Sex,Sex sort,Education level,Education sort,Is total,Census table,Median earnings,Median earnings MOE
+State,Wisconsin,55,2020,Total,3,Less than high school,1,Yes,B20004,28265,753
+State,Wisconsin,55,2020,Total,3,High school graduate,2,Yes,B20004,33769,215
+State,Wisconsin,55,2020,Total,3,Some college or associate's degree,3,Yes,B20004,40001,205
+State,Wisconsin,55,2020,Total,3,Bachelor's degree,5,Yes,B20004,53594,344
+State,Wisconsin,55,2020,Total,3,Graduate or professional degree,6,Yes,B20004,67272,531
+State,Wisconsin,55,2020,Men,2,All,0,Yes,B20004,50126,218
+State,Wisconsin,55,2020,Men,2,Less than high school,1,No,B20004,33209,732
+State,Wisconsin,55,2020,Men,2,High school graduate,2,No,B20004,41074,198
+State,Wisconsin,55,2020,Men,2,Some college or associate's degree,3,No,B20004,49090,464
+State,Wisconsin,55,2020,Men,2,Bachelor's degree,5,No,B20004,65391,599
+State,Wisconsin,55,2020,Men,2,Graduate or professional degree,6,No,B20004,80087,1323
+State,Wisconsin,55,2020,Women,1,All,0,Yes,B20004,35550,185
+State,Wisconsin,55,2020,Women,1,Less than high school,1,No,B20004,21573,546
+State,Wisconsin,55,2020,Women,1,High school graduate,2,No,B20004,26375,210
+State,Wisconsin,55,2020,Women,1,Some college or associate's degree,3,No,B20004,32380,224
+State,Wisconsin,55,2020,Women,1,Bachelor's degree,5,No,B20004,45984,418
+State,Wisconsin,55,2020,Women,1,Graduate or professional degree,6,No,B20004,60875,601
+State,Wisconsin,55,2021,Total,3,Less than high school,1,Yes,B20004,30428,444
+State,Wisconsin,55,2021,Total,3,High school graduate,2,Yes,B20004,35744,295
+State,Wisconsin,55,2021,Total,3,Some college or associate's degree,3,Yes,B20004,42060,240
+State,Wisconsin,55,2021,Total,3,Bachelor's degree,5,Yes,B20004,56866,377
+State,Wisconsin,55,2021,Total,3,Graduate or professional degree,6,Yes,B20004,70620,504
+State,Wisconsin,55,2021,Men,2,All,0,Yes,B20004,52699,189
+State,Wisconsin,55,2021,Men,2,Less than high school,1,No,B20004,35482,631
+State,Wisconsin,55,2021,Men,2,High school graduate,2,No,B20004,42796,264
+State,Wisconsin,55,2021,Men,2,Some college or associate's degree,3,No,B20004,51827,369
+State,Wisconsin,55,2021,Men,2,Bachelor's degree,5,No,B20004,68754,854
+State,Wisconsin,55,2021,Men,2,Graduate or professional degree,6,No,B20004,84304,1160
+State,Wisconsin,55,2021,Women,1,All,0,Yes,B20004,37858,218
+State,Wisconsin,55,2021,Women,1,Less than high school,1,No,B20004,22210,596
+State,Wisconsin,55,2021,Women,1,High school graduate,2,No,B20004,27960,364
+State,Wisconsin,55,2021,Women,1,Some college or associate's degree,3,No,B20004,34297,285
+State,Wisconsin,55,2021,Women,1,Bachelor's degree,5,No,B20004,48887,455
+State,Wisconsin,55,2021,Women,1,Graduate or professional degree,6,No,B20004,63441,577
+State,Wisconsin,55,2022,Total,3,Less than high school,1,Yes,B20004,33617,484
+State,Wisconsin,55,2022,Total,3,High school graduate,2,Yes,B20004,38969,314
+State,Wisconsin,55,2022,Total,3,Some college or associate's degree,3,Yes,B20004,45847,193
+State,Wisconsin,55,2022,Total,3,Bachelor's degree,5,Yes,B20004,61624,417
+State,Wisconsin,55,2022,Total,3,Graduate or professional degree,6,Yes,B20004,76103,466
+State,Wisconsin,55,2022,Men,2,All,0,Yes,B20004,56814,214
+State,Wisconsin,55,2022,Men,2,Less than high school,1,No,B20004,39363,725
+State,Wisconsin,55,2022,Men,2,High school graduate,2,No,B20004,46409,299
+State,Wisconsin,55,2022,Men,2,Some college or associate's degree,3,No,B20004,55702,296
+State,Wisconsin,55,2022,Men,2,Bachelor's degree,5,No,B20004,74563,874
+State,Wisconsin,55,2022,Men,2,Graduate or professional degree,6,No,B20004,91425,1203
+State,Wisconsin,55,2022,Women,1,All,0,Yes,B20004,41340,206
+State,Wisconsin,55,2022,Women,1,Less than high school,1,No,B20004,25150,752
+State,Wisconsin,55,2022,Women,1,High school graduate,2,No,B20004,30546,382
+State,Wisconsin,55,2022,Women,1,Some college or associate's degree,3,No,B20004,37376,279
+State,Wisconsin,55,2022,Women,1,Bachelor's degree,5,No,B20004,53015,426
+State,Wisconsin,55,2022,Women,1,Graduate or professional degree,6,No,B20004,68128,531
+State,Wisconsin,55,2023,Total,3,Less than high school,1,Yes,B20004,35573,492
+State,Wisconsin,55,2023,Total,3,High school graduate,2,Yes,B20004,41003,218
+State,Wisconsin,55,2023,Total,3,Some college or associate's degree,3,Yes,B20004,47921,319
+State,Wisconsin,55,2023,Total,3,Bachelor's degree,5,Yes,B20004,64443,417
+State,Wisconsin,55,2023,Total,3,Graduate or professional degree,6,Yes,B20004,78648,782
+State,Wisconsin,55,2023,Men,2,All,0,Yes,B20004,59257,242
+State,Wisconsin,55,2023,Men,2,Less than high school,1,No,B20004,41292,659
+State,Wisconsin,55,2023,Men,2,High school graduate,2,No,B20004,48479,352
+State,Wisconsin,55,2023,Men,2,Some college or associate's degree,3,No,B20004,57995,356
+State,Wisconsin,55,2023,Men,2,Bachelor's degree,5,No,B20004,77127,641
+State,Wisconsin,55,2023,Men,2,Graduate or professional degree,6,No,B20004,95356,1476
+State,Wisconsin,55,2023,Women,1,All,0,Yes,B20004,43608,301
+State,Wisconsin,55,2023,Women,1,Less than high school,1,No,B20004,26246,1026
+State,Wisconsin,55,2023,Women,1,High school graduate,2,No,B20004,32358,335
+State,Wisconsin,55,2023,Women,1,Some college or associate's degree,3,No,B20004,39533,397
+State,Wisconsin,55,2023,Women,1,Bachelor's degree,5,No,B20004,55401,511
+State,Wisconsin,55,2023,Women,1,Graduate or professional degree,6,No,B20004,70625,547
+State,Wisconsin,55,2024,Total,3,Less than high school,1,Yes,B20004,36585,601
+State,Wisconsin,55,2024,Total,3,High school graduate,2,Yes,B20004,42367,267
+State,Wisconsin,55,2024,Total,3,Some college or associate's degree,3,Yes,B20004,49438,287
+State,Wisconsin,55,2024,Total,3,Bachelor's degree,5,Yes,B20004,66239,342
+State,Wisconsin,55,2024,Total,3,Graduate or professional degree,6,Yes,B20004,79916,746
+State,Wisconsin,55,2024,Men,2,All,0,Yes,B20004,61161,186
+State,Wisconsin,55,2024,Men,2,Less than high school,1,No,B20004,42693,852
+State,Wisconsin,55,2024,Men,2,High school graduate,2,No,B20004,50004,333
+State,Wisconsin,55,2024,Men,2,Some college or associate's degree,3,No,B20004,60007,320
+State,Wisconsin,55,2024,Men,2,Bachelor's degree,5,No,B20004,79604,903
+State,Wisconsin,55,2024,Men,2,Graduate or professional degree,6,No,B20004,97349,1856
+State,Wisconsin,55,2024,Women,1,All,0,Yes,B20004,45444,274
+State,Wisconsin,55,2024,Women,1,Less than high school,1,No,B20004,27311,1000
+State,Wisconsin,55,2024,Women,1,High school graduate,2,No,B20004,33658,342
+State,Wisconsin,55,2024,Women,1,Some college or associate's degree,3,No,B20004,40779,275
+State,Wisconsin,55,2024,Women,1,Bachelor's degree,5,No,B20004,57077,436
+State,Wisconsin,55,2024,Women,1,Graduate or professional degree,6,No,B20004,71627,749

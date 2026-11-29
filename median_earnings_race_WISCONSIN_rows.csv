@@ -1,0 +1,181 @@
+Geography level,county,county_fips,year,Sex,Sex sort,Race,Race sort,Worker type,Is total,Census table,Median earnings,Median earnings MOE
+State,Wisconsin,55,2020,Men,2,All,0,All workers,Yes,B20017,43292,262
+State,Wisconsin,55,2020,Men,2,All,0,"Full-time, year-round",Yes,B20017,53719,220
+State,Wisconsin,55,2020,Women,1,All,0,All workers,Yes,B20017,30593,128
+State,Wisconsin,55,2020,Women,1,All,0,"Full-time, year-round",Yes,B20017,42789,239
+State,Wisconsin,55,2020,Men,2,White (non-Hispanic),1,All workers,No,B20017H,46279,267
+State,Wisconsin,55,2020,Men,2,White (non-Hispanic),1,"Full-time, year-round",No,B20017H,56055,277
+State,Wisconsin,55,2020,Women,1,White (non-Hispanic),1,All workers,No,B20017H,31800,137
+State,Wisconsin,55,2020,Women,1,White (non-Hispanic),1,"Full-time, year-round",No,B20017H,44459,240
+State,Wisconsin,55,2020,Men,2,Black,2,All workers,No,B20017B,26540,754
+State,Wisconsin,55,2020,Men,2,Black,2,"Full-time, year-round",No,B20017B,37398,1366
+State,Wisconsin,55,2020,Women,1,Black,2,All workers,No,B20017B,23923,864
+State,Wisconsin,55,2020,Women,1,Black,2,"Full-time, year-round",No,B20017B,33807,1149
+State,Wisconsin,55,2020,Men,2,Hispanic,3,All workers,No,B20017I,31463,438
+State,Wisconsin,55,2020,Men,2,Hispanic,3,"Full-time, year-round",No,B20017I,38495,813
+State,Wisconsin,55,2020,Women,1,Hispanic,3,All workers,No,B20017I,22391,589
+State,Wisconsin,55,2020,Women,1,Hispanic,3,"Full-time, year-round",No,B20017I,32472,776
+State,Wisconsin,55,2020,Men,2,Asian,4,All workers,No,B20017D,40066,1270
+State,Wisconsin,55,2020,Men,2,Asian,4,"Full-time, year-round",No,B20017D,51633,1225
+State,Wisconsin,55,2020,Women,1,Asian,4,All workers,No,B20017D,29998,1393
+State,Wisconsin,55,2020,Women,1,Asian,4,"Full-time, year-round",No,B20017D,43713,1614
+State,Wisconsin,55,2020,Men,2,AIAN,5,All workers,No,B20017C,28101,2414
+State,Wisconsin,55,2020,Men,2,AIAN,5,"Full-time, year-round",No,B20017C,40546,1132
+State,Wisconsin,55,2020,Women,1,AIAN,5,All workers,No,B20017C,25088,1370
+State,Wisconsin,55,2020,Women,1,AIAN,5,"Full-time, year-round",No,B20017C,34997,1818
+State,Wisconsin,55,2020,Men,2,NHPI,6,All workers,No,B20017E,46058,11028
+State,Wisconsin,55,2020,Men,2,NHPI,6,"Full-time, year-round",No,B20017E,61250,20299
+State,Wisconsin,55,2020,Women,1,NHPI,6,All workers,No,B20017E,17330,6440
+State,Wisconsin,55,2020,Women,1,NHPI,6,"Full-time, year-round",No,B20017E,31811,6670
+State,Wisconsin,55,2020,Men,2,Other,7,All workers,No,B20017F,32036,830
+State,Wisconsin,55,2020,Men,2,Other,7,"Full-time, year-round",No,B20017F,37139,881
+State,Wisconsin,55,2020,Women,1,Other,7,All workers,No,B20017F,21785,678
+State,Wisconsin,55,2020,Women,1,Other,7,"Full-time, year-round",No,B20017F,29483,1682
+State,Wisconsin,55,2020,Men,2,Two or more,8,All workers,No,B20017G,31112,927
+State,Wisconsin,55,2020,Men,2,Two or more,8,"Full-time, year-round",No,B20017G,45495,2155
+State,Wisconsin,55,2020,Women,1,Two or more,8,All workers,No,B20017G,23587,1616
+State,Wisconsin,55,2020,Women,1,Two or more,8,"Full-time, year-round",No,B20017G,39160,1717
+State,Wisconsin,55,2021,Men,2,All,0,All workers,Yes,B20017,45843,269
+State,Wisconsin,55,2021,Men,2,All,0,"Full-time, year-round",Yes,B20017,56764,247
+State,Wisconsin,55,2021,Women,1,All,0,All workers,Yes,B20017,32326,199
+State,Wisconsin,55,2021,Women,1,All,0,"Full-time, year-round",Yes,B20017,45231,265
+State,Wisconsin,55,2021,Men,2,White (non-Hispanic),1,All workers,No,B20017H,49296,289
+State,Wisconsin,55,2021,Men,2,White (non-Hispanic),1,"Full-time, year-round",No,B20017H,59479,319
+State,Wisconsin,55,2021,Women,1,White (non-Hispanic),1,All workers,No,B20017H,33908,204
+State,Wisconsin,55,2021,Women,1,White (non-Hispanic),1,"Full-time, year-round",No,B20017H,46992,262
+State,Wisconsin,55,2021,Men,2,Black,2,All workers,No,B20017B,29468,1220
+State,Wisconsin,55,2021,Men,2,Black,2,"Full-time, year-round",No,B20017B,40013,946
+State,Wisconsin,55,2021,Women,1,Black,2,All workers,No,B20017B,26134,635
+State,Wisconsin,55,2021,Women,1,Black,2,"Full-time, year-round",No,B20017B,36288,1061
+State,Wisconsin,55,2021,Men,2,Hispanic,3,All workers,No,B20017I,33714,650
+State,Wisconsin,55,2021,Men,2,Hispanic,3,"Full-time, year-round",No,B20017I,41315,636
+State,Wisconsin,55,2021,Women,1,Hispanic,3,All workers,No,B20017I,23636,794
+State,Wisconsin,55,2021,Women,1,Hispanic,3,"Full-time, year-round",No,B20017I,34939,1018
+State,Wisconsin,55,2021,Men,2,Asian,4,All workers,No,B20017D,43725,1581
+State,Wisconsin,55,2021,Men,2,Asian,4,"Full-time, year-round",No,B20017D,55515,1877
+State,Wisconsin,55,2021,Women,1,Asian,4,All workers,No,B20017D,32211,1173
+State,Wisconsin,55,2021,Women,1,Asian,4,"Full-time, year-round",No,B20017D,46575,1763
+State,Wisconsin,55,2021,Men,2,AIAN,5,All workers,No,B20017C,30644,1620
+State,Wisconsin,55,2021,Men,2,AIAN,5,"Full-time, year-round",No,B20017C,42788,1225
+State,Wisconsin,55,2021,Women,1,AIAN,5,All workers,No,B20017C,26909,1532
+State,Wisconsin,55,2021,Women,1,AIAN,5,"Full-time, year-round",No,B20017C,36397,1231
+State,Wisconsin,55,2021,Men,2,NHPI,6,All workers,No,B20017E,42321,9133
+State,Wisconsin,55,2021,Men,2,NHPI,6,"Full-time, year-round",No,B20017E,54191,30702
+State,Wisconsin,55,2021,Women,1,NHPI,6,All workers,No,B20017E,19455,5134
+State,Wisconsin,55,2021,Women,1,NHPI,6,"Full-time, year-round",No,B20017E,32083,12512
+State,Wisconsin,55,2021,Men,2,Other,7,All workers,No,B20017F,34651,1088
+State,Wisconsin,55,2021,Men,2,Other,7,"Full-time, year-round",No,B20017F,40790,1138
+State,Wisconsin,55,2021,Women,1,Other,7,All workers,No,B20017F,24017,1158
+State,Wisconsin,55,2021,Women,1,Other,7,"Full-time, year-round",No,B20017F,31703,1418
+State,Wisconsin,55,2021,Men,2,Two or more,8,All workers,No,B20017G,33641,1203
+State,Wisconsin,55,2021,Men,2,Two or more,8,"Full-time, year-round",No,B20017G,47054,1810
+State,Wisconsin,55,2021,Women,1,Two or more,8,All workers,No,B20017G,25736,937
+State,Wisconsin,55,2021,Women,1,Two or more,8,"Full-time, year-round",No,B20017G,41185,890
+State,Wisconsin,55,2022,Men,2,All,0,All workers,Yes,B20017,50064,232
+State,Wisconsin,55,2022,Men,2,All,0,"Full-time, year-round",Yes,B20017,61140,304
+State,Wisconsin,55,2022,Women,1,All,0,All workers,Yes,B20017,35339,230
+State,Wisconsin,55,2022,Women,1,All,0,"Full-time, year-round",Yes,B20017,49248,276
+State,Wisconsin,55,2022,Men,2,White (non-Hispanic),1,All workers,No,B20017H,53154,264
+State,Wisconsin,55,2022,Men,2,White (non-Hispanic),1,"Full-time, year-round",No,B20017H,64136,316
+State,Wisconsin,55,2022,Women,1,White (non-Hispanic),1,All workers,No,B20017H,37001,229
+State,Wisconsin,55,2022,Women,1,White (non-Hispanic),1,"Full-time, year-round",No,B20017H,51166,244
+State,Wisconsin,55,2022,Men,2,Black,2,All workers,No,B20017B,33202,870
+State,Wisconsin,55,2022,Men,2,Black,2,"Full-time, year-round",No,B20017B,44466,1396
+State,Wisconsin,55,2022,Women,1,Black,2,All workers,No,B20017B,29388,807
+State,Wisconsin,55,2022,Women,1,Black,2,"Full-time, year-round",No,B20017B,39908,976
+State,Wisconsin,55,2022,Men,2,Hispanic,3,All workers,No,B20017I,37337,606
+State,Wisconsin,55,2022,Men,2,Hispanic,3,"Full-time, year-round",No,B20017I,45509,524
+State,Wisconsin,55,2022,Women,1,Hispanic,3,All workers,No,B20017I,26975,665
+State,Wisconsin,55,2022,Women,1,Hispanic,3,"Full-time, year-round",No,B20017I,37894,921
+State,Wisconsin,55,2022,Men,2,Asian,4,All workers,No,B20017D,47310,1674
+State,Wisconsin,55,2022,Men,2,Asian,4,"Full-time, year-round",No,B20017D,60204,2293
+State,Wisconsin,55,2022,Women,1,Asian,4,All workers,No,B20017D,35663,1293
+State,Wisconsin,55,2022,Women,1,Asian,4,"Full-time, year-round",No,B20017D,50251,1484
+State,Wisconsin,55,2022,Men,2,AIAN,5,All workers,No,B20017C,34217,2232
+State,Wisconsin,55,2022,Men,2,AIAN,5,"Full-time, year-round",No,B20017C,45935,1384
+State,Wisconsin,55,2022,Women,1,AIAN,5,All workers,No,B20017C,28952,1680
+State,Wisconsin,55,2022,Women,1,AIAN,5,"Full-time, year-round",No,B20017C,38934,1279
+State,Wisconsin,55,2022,Men,2,NHPI,6,All workers,No,B20017E,41641,13444
+State,Wisconsin,55,2022,Men,2,NHPI,6,"Full-time, year-round",No,B20017E,47258,26822
+State,Wisconsin,55,2022,Women,1,NHPI,6,All workers,No,B20017E,27438,14041
+State,Wisconsin,55,2022,Women,1,NHPI,6,"Full-time, year-round",No,B20017E,36250,2491
+State,Wisconsin,55,2022,Men,2,Other,7,All workers,No,B20017F,37653,1260
+State,Wisconsin,55,2022,Men,2,Other,7,"Full-time, year-round",No,B20017F,45356,905
+State,Wisconsin,55,2022,Women,1,Other,7,All workers,No,B20017F,28016,1175
+State,Wisconsin,55,2022,Women,1,Other,7,"Full-time, year-round",No,B20017F,35221,1527
+State,Wisconsin,55,2022,Men,2,Two or more,8,All workers,No,B20017G,37955,1215
+State,Wisconsin,55,2022,Men,2,Two or more,8,"Full-time, year-round",No,B20017G,50618,1508
+State,Wisconsin,55,2022,Women,1,Two or more,8,All workers,No,B20017G,27993,1174
+State,Wisconsin,55,2022,Women,1,Two or more,8,"Full-time, year-round",No,B20017G,43528,1271
+State,Wisconsin,55,2023,Men,2,All,0,All workers,Yes,B20017,52471,262
+State,Wisconsin,55,2023,Men,2,All,0,"Full-time, year-round",Yes,B20017,63943,320
+State,Wisconsin,55,2023,Women,1,All,0,All workers,Yes,B20017,37602,285
+State,Wisconsin,55,2023,Women,1,All,0,"Full-time, year-round",Yes,B20017,51818,246
+State,Wisconsin,55,2023,Men,2,White (non-Hispanic),1,All workers,No,B20017H,55619,340
+State,Wisconsin,55,2023,Men,2,White (non-Hispanic),1,"Full-time, year-round",No,B20017H,66997,277
+State,Wisconsin,55,2023,Women,1,White (non-Hispanic),1,All workers,No,B20017H,39698,296
+State,Wisconsin,55,2023,Women,1,White (non-Hispanic),1,"Full-time, year-round",No,B20017H,53628,282
+State,Wisconsin,55,2023,Men,2,Black,2,All workers,No,B20017B,36009,907
+State,Wisconsin,55,2023,Men,2,Black,2,"Full-time, year-round",No,B20017B,46828,924
+State,Wisconsin,55,2023,Women,1,Black,2,All workers,No,B20017B,31595,874
+State,Wisconsin,55,2023,Women,1,Black,2,"Full-time, year-round",No,B20017B,42188,911
+State,Wisconsin,55,2023,Men,2,Hispanic,3,All workers,No,B20017I,40028,704
+State,Wisconsin,55,2023,Men,2,Hispanic,3,"Full-time, year-round",No,B20017I,48238,717
+State,Wisconsin,55,2023,Women,1,Hispanic,3,All workers,No,B20017I,29569,928
+State,Wisconsin,55,2023,Women,1,Hispanic,3,"Full-time, year-round",No,B20017I,41342,553
+State,Wisconsin,55,2023,Men,2,Asian,4,All workers,No,B20017D,50620,1937
+State,Wisconsin,55,2023,Men,2,Asian,4,"Full-time, year-round",No,B20017D,63358,2536
+State,Wisconsin,55,2023,Women,1,Asian,4,All workers,No,B20017D,38106,1476
+State,Wisconsin,55,2023,Women,1,Asian,4,"Full-time, year-round",No,B20017D,52299,1478
+State,Wisconsin,55,2023,Men,2,AIAN,5,All workers,No,B20017C,36084,2330
+State,Wisconsin,55,2023,Men,2,AIAN,5,"Full-time, year-round",No,B20017C,48640,2282
+State,Wisconsin,55,2023,Women,1,AIAN,5,All workers,No,B20017C,30010,2002
+State,Wisconsin,55,2023,Women,1,AIAN,5,"Full-time, year-round",No,B20017C,41500,1844
+State,Wisconsin,55,2023,Men,2,NHPI,6,All workers,No,B20017E,43268,3833
+State,Wisconsin,55,2023,Men,2,NHPI,6,"Full-time, year-round",No,B20017E,53636,46508
+State,Wisconsin,55,2023,Women,1,NHPI,6,All workers,No,B20017E,31087,12027
+State,Wisconsin,55,2023,Women,1,NHPI,6,"Full-time, year-round",No,B20017E,40197,18470
+State,Wisconsin,55,2023,Men,2,Other,7,All workers,No,B20017F,40525,876
+State,Wisconsin,55,2023,Men,2,Other,7,"Full-time, year-round",No,B20017F,47726,1337
+State,Wisconsin,55,2023,Women,1,Other,7,All workers,No,B20017F,30632,1009
+State,Wisconsin,55,2023,Women,1,Other,7,"Full-time, year-round",No,B20017F,39355,2103
+State,Wisconsin,55,2023,Men,2,Two or more,8,All workers,No,B20017G,40976,858
+State,Wisconsin,55,2023,Men,2,Two or more,8,"Full-time, year-round",No,B20017G,52823,1359
+State,Wisconsin,55,2023,Women,1,Two or more,8,All workers,No,B20017G,30750,887
+State,Wisconsin,55,2023,Women,1,Two or more,8,"Full-time, year-round",No,B20017G,45831,992
+State,Wisconsin,55,2024,Men,2,All,0,All workers,Yes,B20017,53912,250
+State,Wisconsin,55,2024,Men,2,All,0,"Full-time, year-round",Yes,B20017,65871,282
+State,Wisconsin,55,2024,Women,1,All,0,All workers,Yes,B20017,39495,291
+State,Wisconsin,55,2024,Women,1,All,0,"Full-time, year-round",Yes,B20017,53435,303
+State,Wisconsin,55,2024,Men,2,White (non-Hispanic),1,All workers,No,B20017H,57422,293
+State,Wisconsin,55,2024,Men,2,White (non-Hispanic),1,"Full-time, year-round",No,B20017H,68923,393
+State,Wisconsin,55,2024,Women,1,White (non-Hispanic),1,All workers,No,B20017H,41214,217
+State,Wisconsin,55,2024,Women,1,White (non-Hispanic),1,"Full-time, year-round",No,B20017H,55342,349
+State,Wisconsin,55,2024,Men,2,Black,2,All workers,No,B20017B,37310,933
+State,Wisconsin,55,2024,Men,2,Black,2,"Full-time, year-round",No,B20017B,49247,929
+State,Wisconsin,55,2024,Women,1,Black,2,All workers,No,B20017B,33354,855
+State,Wisconsin,55,2024,Women,1,Black,2,"Full-time, year-round",No,B20017B,44487,1021
+State,Wisconsin,55,2024,Men,2,Hispanic,3,All workers,No,B20017I,41751,727
+State,Wisconsin,55,2024,Men,2,Hispanic,3,"Full-time, year-round",No,B20017I,50236,739
+State,Wisconsin,55,2024,Women,1,Hispanic,3,All workers,No,B20017I,30731,662
+State,Wisconsin,55,2024,Women,1,Hispanic,3,"Full-time, year-round",No,B20017I,42214,740
+State,Wisconsin,55,2024,Men,2,Asian,4,All workers,No,B20017D,53030,1494
+State,Wisconsin,55,2024,Men,2,Asian,4,"Full-time, year-round",No,B20017D,65275,2063
+State,Wisconsin,55,2024,Women,1,Asian,4,All workers,No,B20017D,40284,1249
+State,Wisconsin,55,2024,Women,1,Asian,4,"Full-time, year-round",No,B20017D,54053,1568
+State,Wisconsin,55,2024,Men,2,AIAN,5,All workers,No,B20017C,40612,2225
+State,Wisconsin,55,2024,Men,2,AIAN,5,"Full-time, year-round",No,B20017C,50886,1401
+State,Wisconsin,55,2024,Women,1,AIAN,5,All workers,No,B20017C,32580,2278
+State,Wisconsin,55,2024,Women,1,AIAN,5,"Full-time, year-round",No,B20017C,42031,1080
+State,Wisconsin,55,2024,Men,2,NHPI,6,All workers,No,B20017E,54728,19965
+State,Wisconsin,55,2024,Men,2,NHPI,6,"Full-time, year-round",No,B20017E,79423,25806
+State,Wisconsin,55,2024,Women,1,NHPI,6,All workers,No,B20017E,,
+State,Wisconsin,55,2024,Women,1,NHPI,6,"Full-time, year-round",No,B20017E,56667,9778
+State,Wisconsin,55,2024,Men,2,Other,7,All workers,No,B20017F,42062,987
+State,Wisconsin,55,2024,Men,2,Other,7,"Full-time, year-round",No,B20017F,50175,1419
+State,Wisconsin,55,2024,Women,1,Other,7,All workers,No,B20017F,31129,1017
+State,Wisconsin,55,2024,Women,1,Other,7,"Full-time, year-round",No,B20017F,40526,941
+State,Wisconsin,55,2024,Men,2,Two or more,8,All workers,No,B20017G,42411,958
+State,Wisconsin,55,2024,Men,2,Two or more,8,"Full-time, year-round",No,B20017G,54184,1066
+State,Wisconsin,55,2024,Women,1,Two or more,8,All workers,No,B20017G,31840,848
+State,Wisconsin,55,2024,Women,1,Two or more,8,"Full-time, year-round",No,B20017G,47490,1209

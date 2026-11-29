@@ -1,0 +1,1081 @@
+Geography level,county,county_fips,year,Sex,Sex sort,Occupation,Occupation sort,Occupation level,Worker type,Is total,Census table,Median earnings,Median earnings MOE
+State,Wisconsin,55,2020,Total,3,All occupations,1,Total,All workers,Yes,S2411,39843,208
+State,Wisconsin,55,2020,Men,2,All occupations,1,Total,All workers,Yes,S2411,46556,267
+State,Wisconsin,55,2020,Women,1,All occupations,1,Total,All workers,Yes,S2411,32613,203
+State,Wisconsin,55,2020,Total,3,"Management, business, science, and arts occupations",2,Major group,All workers,Yes,S2411,56032,290
+State,Wisconsin,55,2020,Men,2,"Management, business, science, and arts occupations",2,Major group,All workers,No,S2411,67884,545
+State,Wisconsin,55,2020,Women,1,"Management, business, science, and arts occupations",2,Major group,All workers,No,S2411,49310,312
+State,Wisconsin,55,2020,Total,3,"Management, business, and financial occupations",3,Subgroup,All workers,Yes,S2411,62479,510
+State,Wisconsin,55,2020,Men,2,"Management, business, and financial occupations",3,Subgroup,All workers,No,S2411,73099,887
+State,Wisconsin,55,2020,Women,1,"Management, business, and financial occupations",3,Subgroup,All workers,No,S2411,53550,619
+State,Wisconsin,55,2020,Total,3,Management occupations,4,Detail,All workers,Yes,S2411,65756,566
+State,Wisconsin,55,2020,Men,2,Management occupations,4,Detail,All workers,No,S2411,75849,838
+State,Wisconsin,55,2020,Women,1,Management occupations,4,Detail,All workers,No,S2411,54871,931
+State,Wisconsin,55,2020,Total,3,Business and financial operations occupations,5,Detail,All workers,Yes,S2411,57941,851
+State,Wisconsin,55,2020,Men,2,Business and financial operations occupations,5,Detail,All workers,No,S2411,67926,1317
+State,Wisconsin,55,2020,Women,1,Business and financial operations occupations,5,Detail,All workers,No,S2411,52251,728
+State,Wisconsin,55,2020,Total,3,"Computer, engineering, and science occupations",6,Subgroup,All workers,Yes,S2411,68694,838
+State,Wisconsin,55,2020,Men,2,"Computer, engineering, and science occupations",6,Subgroup,All workers,No,S2411,72462,740
+State,Wisconsin,55,2020,Women,1,"Computer, engineering, and science occupations",6,Subgroup,All workers,No,S2411,58403,1677
+State,Wisconsin,55,2020,Total,3,Computer and mathematical occupations,7,Detail,All workers,Yes,S2411,71815,1111
+State,Wisconsin,55,2020,Men,2,Computer and mathematical occupations,7,Detail,All workers,No,S2411,74902,1314
+State,Wisconsin,55,2020,Women,1,Computer and mathematical occupations,7,Detail,All workers,No,S2411,63646,2188
+State,Wisconsin,55,2020,Total,3,Architecture and engineering occupations,8,Detail,All workers,Yes,S2411,72573,878
+State,Wisconsin,55,2020,Men,2,Architecture and engineering occupations,8,Detail,All workers,No,S2411,74038,937
+State,Wisconsin,55,2020,Women,1,Architecture and engineering occupations,8,Detail,All workers,No,S2411,61724,2319
+State,Wisconsin,55,2020,Total,3,"Life, physical, and social science occupations",9,Detail,All workers,Yes,S2411,52856,1279
+State,Wisconsin,55,2020,Men,2,"Life, physical, and social science occupations",9,Detail,All workers,No,S2411,56093,1756
+State,Wisconsin,55,2020,Women,1,"Life, physical, and social science occupations",9,Detail,All workers,No,S2411,50492,1353
+State,Wisconsin,55,2020,Total,3,"Education, legal, community service, arts, and media occupations",10,Subgroup,All workers,Yes,S2411,43107,394
+State,Wisconsin,55,2020,Men,2,"Education, legal, community service, arts, and media occupations",10,Subgroup,All workers,No,S2411,50823,756
+State,Wisconsin,55,2020,Women,1,"Education, legal, community service, arts, and media occupations",10,Subgroup,All workers,No,S2411,40272,389
+State,Wisconsin,55,2020,Total,3,Community and social service occupations,11,Detail,All workers,Yes,S2411,43922,825
+State,Wisconsin,55,2020,Men,2,Community and social service occupations,11,Detail,All workers,No,S2411,45576,1568
+State,Wisconsin,55,2020,Women,1,Community and social service occupations,11,Detail,All workers,No,S2411,43422,919
+State,Wisconsin,55,2020,Total,3,Legal occupations,12,Detail,All workers,Yes,S2411,69845,3671
+State,Wisconsin,55,2020,Men,2,Legal occupations,12,Detail,All workers,No,S2411,95324,4531
+State,Wisconsin,55,2020,Women,1,Legal occupations,12,Detail,All workers,No,S2411,53032,2635
+State,Wisconsin,55,2020,Total,3,"Educational instruction, and library occupations",13,Detail,All workers,Yes,S2411,42387,538
+State,Wisconsin,55,2020,Men,2,"Educational instruction, and library occupations",13,Detail,All workers,No,S2411,51691,1074
+State,Wisconsin,55,2020,Women,1,"Educational instruction, and library occupations",13,Detail,All workers,No,S2411,38877,1036
+State,Wisconsin,55,2020,Total,3,"Arts, design, entertainment, sports, and media occupations",14,Detail,All workers,Yes,S2411,37875,1467
+State,Wisconsin,55,2020,Men,2,"Arts, design, entertainment, sports, and media occupations",14,Detail,All workers,No,S2411,44650,1721
+State,Wisconsin,55,2020,Women,1,"Arts, design, entertainment, sports, and media occupations",14,Detail,All workers,No,S2411,30849,1150
+State,Wisconsin,55,2020,Total,3,Healthcare practitioners and technical occupations,15,Subgroup,All workers,Yes,S2411,56713,706
+State,Wisconsin,55,2020,Men,2,Healthcare practitioners and technical occupations,15,Subgroup,All workers,No,S2411,82247,3636
+State,Wisconsin,55,2020,Women,1,Healthcare practitioners and technical occupations,15,Subgroup,All workers,No,S2411,53231,557
+State,Wisconsin,55,2020,Total,3,Health diagnosing and treating practitioners and other technical occupations,16,Detail,All workers,Yes,S2411,65755,575
+State,Wisconsin,55,2020,Men,2,Health diagnosing and treating practitioners and other technical occupations,16,Detail,All workers,No,S2411,108660,6405
+State,Wisconsin,55,2020,Women,1,Health diagnosing and treating practitioners and other technical occupations,16,Detail,All workers,No,S2411,62025,566
+State,Wisconsin,55,2020,Total,3,Health technologists and technicians,17,Detail,All workers,Yes,S2411,38992,796
+State,Wisconsin,55,2020,Men,2,Health technologists and technicians,17,Detail,All workers,No,S2411,45469,2178
+State,Wisconsin,55,2020,Women,1,Health technologists and technicians,17,Detail,All workers,No,S2411,37723,868
+State,Wisconsin,55,2020,Total,3,Service occupations,18,Major group,All workers,Yes,S2411,19851,329
+State,Wisconsin,55,2020,Men,2,Service occupations,18,Major group,All workers,No,S2411,23963,659
+State,Wisconsin,55,2020,Women,1,Service occupations,18,Major group,All workers,No,S2411,17341,266
+State,Wisconsin,55,2020,Total,3,Healthcare support occupations,19,Subgroup,All workers,Yes,S2411,23668,482
+State,Wisconsin,55,2020,Men,2,Healthcare support occupations,19,Subgroup,All workers,No,S2411,24476,1608
+State,Wisconsin,55,2020,Women,1,Healthcare support occupations,19,Subgroup,All workers,No,S2411,23581,523
+State,Wisconsin,55,2020,Total,3,Protective service occupations,20,Subgroup,All workers,Yes,S2411,50851,834
+State,Wisconsin,55,2020,Men,2,Protective service occupations,20,Subgroup,All workers,No,S2411,54053,1087
+State,Wisconsin,55,2020,Women,1,Protective service occupations,20,Subgroup,All workers,No,S2411,35696,2981
+State,Wisconsin,55,2020,Total,3,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,All workers,Yes,S2411,31100,1053
+State,Wisconsin,55,2020,Men,2,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,All workers,No,S2411,35633,1566
+State,Wisconsin,55,2020,Women,1,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,All workers,No,S2411,18775,4442
+State,Wisconsin,55,2020,Total,3,Law enforcement workers including supervisors,22,Detail,All workers,Yes,S2411,61892,1132
+State,Wisconsin,55,2020,Men,2,Law enforcement workers including supervisors,22,Detail,All workers,No,S2411,64506,1496
+State,Wisconsin,55,2020,Women,1,Law enforcement workers including supervisors,22,Detail,All workers,No,S2411,53384,1664
+State,Wisconsin,55,2020,Total,3,Food preparation and serving related occupations,23,Subgroup,All workers,Yes,S2411,12422,273
+State,Wisconsin,55,2020,Men,2,Food preparation and serving related occupations,23,Subgroup,All workers,No,S2411,14217,645
+State,Wisconsin,55,2020,Women,1,Food preparation and serving related occupations,23,Subgroup,All workers,No,S2411,11694,261
+State,Wisconsin,55,2020,Total,3,Building and grounds cleaning and maintenance occupations,24,Subgroup,All workers,Yes,S2411,22236,432
+State,Wisconsin,55,2020,Men,2,Building and grounds cleaning and maintenance occupations,24,Subgroup,All workers,No,S2411,27256,726
+State,Wisconsin,55,2020,Women,1,Building and grounds cleaning and maintenance occupations,24,Subgroup,All workers,No,S2411,16363,761
+State,Wisconsin,55,2020,Total,3,Personal care and service occupations,25,Subgroup,All workers,Yes,S2411,16984,464
+State,Wisconsin,55,2020,Men,2,Personal care and service occupations,25,Subgroup,All workers,No,S2411,19593,2975
+State,Wisconsin,55,2020,Women,1,Personal care and service occupations,25,Subgroup,All workers,No,S2411,16780,456
+State,Wisconsin,55,2020,Total,3,Sales and office occupations,26,Major group,All workers,Yes,S2411,33586,279
+State,Wisconsin,55,2020,Men,2,Sales and office occupations,26,Major group,All workers,No,S2411,43363,601
+State,Wisconsin,55,2020,Women,1,Sales and office occupations,26,Major group,All workers,No,S2411,30739,214
+State,Wisconsin,55,2020,Total,3,Sales and related occupations,27,Subgroup,All workers,Yes,S2411,33667,784
+State,Wisconsin,55,2020,Men,2,Sales and related occupations,27,Subgroup,All workers,No,S2411,48069,1518
+State,Wisconsin,55,2020,Women,1,Sales and related occupations,27,Subgroup,All workers,No,S2411,22423,654
+State,Wisconsin,55,2020,Total,3,Office and administrative support occupations,28,Subgroup,All workers,Yes,S2411,33558,272
+State,Wisconsin,55,2020,Men,2,Office and administrative support occupations,28,Subgroup,All workers,No,S2411,37555,903
+State,Wisconsin,55,2020,Women,1,Office and administrative support occupations,28,Subgroup,All workers,No,S2411,32809,275
+State,Wisconsin,55,2020,Total,3,"Natural resources, construction, and maintenance occupations",29,Major group,All workers,Yes,S2411,44825,459
+State,Wisconsin,55,2020,Men,2,"Natural resources, construction, and maintenance occupations",29,Major group,All workers,No,S2411,45889,475
+State,Wisconsin,55,2020,Women,1,"Natural resources, construction, and maintenance occupations",29,Major group,All workers,No,S2411,25412,1205
+State,Wisconsin,55,2020,Total,3,"Farming, fishing, and forestry occupations",30,Subgroup,All workers,Yes,S2411,25895,861
+State,Wisconsin,55,2020,Men,2,"Farming, fishing, and forestry occupations",30,Subgroup,All workers,No,S2411,30294,968
+State,Wisconsin,55,2020,Women,1,"Farming, fishing, and forestry occupations",30,Subgroup,All workers,No,S2411,16558,981
+State,Wisconsin,55,2020,Total,3,Construction and extraction occupations,31,Subgroup,All workers,Yes,S2411,46392,690
+State,Wisconsin,55,2020,Men,2,Construction and extraction occupations,31,Subgroup,All workers,No,S2411,46816,712
+State,Wisconsin,55,2020,Women,1,Construction and extraction occupations,31,Subgroup,All workers,No,S2411,33646,3990
+State,Wisconsin,55,2020,Total,3,"Installation, maintenance, and repair occupations",32,Subgroup,All workers,Yes,S2411,48222,828
+State,Wisconsin,55,2020,Men,2,"Installation, maintenance, and repair occupations",32,Subgroup,All workers,No,S2411,48781,892
+State,Wisconsin,55,2020,Women,1,"Installation, maintenance, and repair occupations",32,Subgroup,All workers,No,S2411,36468,2365
+State,Wisconsin,55,2020,Total,3,"Production, transportation, and material moving occupations",33,Major group,All workers,Yes,S2411,36005,295
+State,Wisconsin,55,2020,Men,2,"Production, transportation, and material moving occupations",33,Major group,All workers,No,S2411,40014,326
+State,Wisconsin,55,2020,Women,1,"Production, transportation, and material moving occupations",33,Major group,All workers,No,S2411,27115,389
+State,Wisconsin,55,2020,Total,3,Production occupations,34,Subgroup,All workers,Yes,S2411,39168,469
+State,Wisconsin,55,2020,Men,2,Production occupations,34,Subgroup,All workers,No,S2411,42864,443
+State,Wisconsin,55,2020,Women,1,Production occupations,34,Subgroup,All workers,No,S2411,29793,631
+State,Wisconsin,55,2020,Total,3,Transportation occupations,35,Subgroup,All workers,Yes,S2411,40635,609
+State,Wisconsin,55,2020,Men,2,Transportation occupations,35,Subgroup,All workers,No,S2411,42990,776
+State,Wisconsin,55,2020,Women,1,Transportation occupations,35,Subgroup,All workers,No,S2411,20335,1554
+State,Wisconsin,55,2020,Total,3,Material moving occupations,36,Subgroup,All workers,Yes,S2411,26907,470
+State,Wisconsin,55,2020,Men,2,Material moving occupations,36,Subgroup,All workers,No,S2411,28939,980
+State,Wisconsin,55,2020,Women,1,Material moving occupations,36,Subgroup,All workers,No,S2411,23234,890
+State,Wisconsin,55,2020,Total,3,All occupations,1,Total,"Full-time, year-round",Yes,S2412,49517,225
+State,Wisconsin,55,2020,Men,2,All occupations,1,Total,"Full-time, year-round",Yes,S2412,53830,221
+State,Wisconsin,55,2020,Women,1,All occupations,1,Total,"Full-time, year-round",Yes,S2412,42865,240
+State,Wisconsin,55,2020,Total,3,"Management, business, science, and arts occupations",2,Major group,"Full-time, year-round",Yes,S2412,64002,314
+State,Wisconsin,55,2020,Men,2,"Management, business, science, and arts occupations",2,Major group,"Full-time, year-round",No,S2412,74018,531
+State,Wisconsin,55,2020,Women,1,"Management, business, science, and arts occupations",2,Major group,"Full-time, year-round",No,S2412,56169,377
+State,Wisconsin,55,2020,Total,3,"Management, business, and financial occupations",3,Subgroup,"Full-time, year-round",Yes,S2412,67915,636
+State,Wisconsin,55,2020,Men,2,"Management, business, and financial occupations",3,Subgroup,"Full-time, year-round",No,S2412,78566,975
+State,Wisconsin,55,2020,Women,1,"Management, business, and financial occupations",3,Subgroup,"Full-time, year-round",No,S2412,59241,819
+State,Wisconsin,55,2020,Total,3,Management occupations,4,Detail,"Full-time, year-round",Yes,S2412,71679,529
+State,Wisconsin,55,2020,Men,2,Management occupations,4,Detail,"Full-time, year-round",No,S2412,80982,678
+State,Wisconsin,55,2020,Women,1,Management occupations,4,Detail,"Full-time, year-round",No,S2412,61696,851
+State,Wisconsin,55,2020,Total,3,Business and financial operations occupations,5,Detail,"Full-time, year-round",Yes,S2412,62623,859
+State,Wisconsin,55,2020,Men,2,Business and financial operations occupations,5,Detail,"Full-time, year-round",No,S2412,73271,1460
+State,Wisconsin,55,2020,Women,1,Business and financial operations occupations,5,Detail,"Full-time, year-round",No,S2412,56505,870
+State,Wisconsin,55,2020,Total,3,"Computer, engineering, and science occupations",6,Subgroup,"Full-time, year-round",Yes,S2412,73305,639
+State,Wisconsin,55,2020,Men,2,"Computer, engineering, and science occupations",6,Subgroup,"Full-time, year-round",No,S2412,76095,706
+State,Wisconsin,55,2020,Women,1,"Computer, engineering, and science occupations",6,Subgroup,"Full-time, year-round",No,S2412,63919,1538
+State,Wisconsin,55,2020,Total,3,Computer and mathematical occupations,7,Detail,"Full-time, year-round",Yes,S2412,76074,1000
+State,Wisconsin,55,2020,Men,2,Computer and mathematical occupations,7,Detail,"Full-time, year-round",No,S2412,79150,1669
+State,Wisconsin,55,2020,Women,1,Computer and mathematical occupations,7,Detail,"Full-time, year-round",No,S2412,67364,2133
+State,Wisconsin,55,2020,Total,3,Architecture and engineering occupations,8,Detail,"Full-time, year-round",Yes,S2412,75309,936
+State,Wisconsin,55,2020,Men,2,Architecture and engineering occupations,8,Detail,"Full-time, year-round",No,S2412,76582,1057
+State,Wisconsin,55,2020,Women,1,Architecture and engineering occupations,8,Detail,"Full-time, year-round",No,S2412,67806,3966
+State,Wisconsin,55,2020,Total,3,"Life, physical, and social science occupations",9,Detail,"Full-time, year-round",Yes,S2412,58738,1394
+State,Wisconsin,55,2020,Men,2,"Life, physical, and social science occupations",9,Detail,"Full-time, year-round",No,S2412,61270,1620
+State,Wisconsin,55,2020,Women,1,"Life, physical, and social science occupations",9,Detail,"Full-time, year-round",No,S2412,55801,2427
+State,Wisconsin,55,2020,Total,3,"Education, legal, community service, arts, and media occupations",10,Subgroup,"Full-time, year-round",Yes,S2412,51367,384
+State,Wisconsin,55,2020,Men,2,"Education, legal, community service, arts, and media occupations",10,Subgroup,"Full-time, year-round",No,S2412,58456,882
+State,Wisconsin,55,2020,Women,1,"Education, legal, community service, arts, and media occupations",10,Subgroup,"Full-time, year-round",No,S2412,48247,531
+State,Wisconsin,55,2020,Total,3,Community and social service occupations,11,Detail,"Full-time, year-round",Yes,S2412,48599,662
+State,Wisconsin,55,2020,Men,2,Community and social service occupations,11,Detail,"Full-time, year-round",No,S2412,50790,1515
+State,Wisconsin,55,2020,Women,1,Community and social service occupations,11,Detail,"Full-time, year-round",No,S2412,47794,801
+State,Wisconsin,55,2020,Total,3,Legal occupations,12,Detail,"Full-time, year-round",Yes,S2412,77897,4663
+State,Wisconsin,55,2020,Men,2,Legal occupations,12,Detail,"Full-time, year-round",No,S2412,105432,6850
+State,Wisconsin,55,2020,Women,1,Legal occupations,12,Detail,"Full-time, year-round",No,S2412,58923,3190
+State,Wisconsin,55,2020,Total,3,"Educational instruction, and library occupations",13,Detail,"Full-time, year-round",Yes,S2412,50705,564
+State,Wisconsin,55,2020,Men,2,"Educational instruction, and library occupations",13,Detail,"Full-time, year-round",No,S2412,58603,1243
+State,Wisconsin,55,2020,Women,1,"Educational instruction, and library occupations",13,Detail,"Full-time, year-round",No,S2412,47583,732
+State,Wisconsin,55,2020,Total,3,"Arts, design, entertainment, sports, and media occupations",14,Detail,"Full-time, year-round",Yes,S2412,51117,987
+State,Wisconsin,55,2020,Men,2,"Arts, design, entertainment, sports, and media occupations",14,Detail,"Full-time, year-round",No,S2412,54711,1642
+State,Wisconsin,55,2020,Women,1,"Arts, design, entertainment, sports, and media occupations",14,Detail,"Full-time, year-round",No,S2412,46505,1156
+State,Wisconsin,55,2020,Total,3,Healthcare practitioners and technical occupations,15,Subgroup,"Full-time, year-round",Yes,S2412,65014,488
+State,Wisconsin,55,2020,Men,2,Healthcare practitioners and technical occupations,15,Subgroup,"Full-time, year-round",No,S2412,91815,4126
+State,Wisconsin,55,2020,Women,1,Healthcare practitioners and technical occupations,15,Subgroup,"Full-time, year-round",No,S2412,62011,568
+State,Wisconsin,55,2020,Total,3,Health diagnosing and treating practitioners and other technical occupations,16,Detail,"Full-time, year-round",Yes,S2412,74920,868
+State,Wisconsin,55,2020,Men,2,Health diagnosing and treating practitioners and other technical occupations,16,Detail,"Full-time, year-round",No,S2412,125631,7161
+State,Wisconsin,55,2020,Women,1,Health diagnosing and treating practitioners and other technical occupations,16,Detail,"Full-time, year-round",No,S2412,69650,954
+State,Wisconsin,55,2020,Total,3,Health technologists and technicians,17,Detail,"Full-time, year-round",Yes,S2412,43716,904
+State,Wisconsin,55,2020,Men,2,Health technologists and technicians,17,Detail,"Full-time, year-round",No,S2412,51126,1388
+State,Wisconsin,55,2020,Women,1,Health technologists and technicians,17,Detail,"Full-time, year-round",No,S2412,42245,659
+State,Wisconsin,55,2020,Total,3,Service occupations,18,Major group,"Full-time, year-round",Yes,S2412,31412,215
+State,Wisconsin,55,2020,Men,2,Service occupations,18,Major group,"Full-time, year-round",No,S2412,38046,928
+State,Wisconsin,55,2020,Women,1,Service occupations,18,Major group,"Full-time, year-round",No,S2412,27664,419
+State,Wisconsin,55,2020,Total,3,Healthcare support occupations,19,Subgroup,"Full-time, year-round",Yes,S2412,30545,332
+State,Wisconsin,55,2020,Men,2,Healthcare support occupations,19,Subgroup,"Full-time, year-round",No,S2412,31842,989
+State,Wisconsin,55,2020,Women,1,Healthcare support occupations,19,Subgroup,"Full-time, year-round",No,S2412,30368,374
+State,Wisconsin,55,2020,Total,3,Protective service occupations,20,Subgroup,"Full-time, year-round",Yes,S2412,59102,1296
+State,Wisconsin,55,2020,Men,2,Protective service occupations,20,Subgroup,"Full-time, year-round",No,S2412,62005,1048
+State,Wisconsin,55,2020,Women,1,Protective service occupations,20,Subgroup,"Full-time, year-round",No,S2412,50109,2604
+State,Wisconsin,55,2020,Total,3,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,"Full-time, year-round",Yes,S2412,45755,2109
+State,Wisconsin,55,2020,Men,2,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,"Full-time, year-round",No,S2412,49716,2536
+State,Wisconsin,55,2020,Women,1,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,"Full-time, year-round",No,S2412,34530,2611
+State,Wisconsin,55,2020,Total,3,Law enforcement workers including supervisors,22,Detail,"Full-time, year-round",Yes,S2412,64030,1386
+State,Wisconsin,55,2020,Men,2,Law enforcement workers including supervisors,22,Detail,"Full-time, year-round",No,S2412,66316,1062
+State,Wisconsin,55,2020,Women,1,Law enforcement workers including supervisors,22,Detail,"Full-time, year-round",No,S2412,54823,3462
+State,Wisconsin,55,2020,Total,3,Food preparation and serving related occupations,23,Subgroup,"Full-time, year-round",Yes,S2412,25059,409
+State,Wisconsin,55,2020,Men,2,Food preparation and serving related occupations,23,Subgroup,"Full-time, year-round",No,S2412,26323,450
+State,Wisconsin,55,2020,Women,1,Food preparation and serving related occupations,23,Subgroup,"Full-time, year-round",No,S2412,23524,566
+State,Wisconsin,55,2020,Total,3,Building and grounds cleaning and maintenance occupations,24,Subgroup,"Full-time, year-round",Yes,S2412,32425,584
+State,Wisconsin,55,2020,Men,2,Building and grounds cleaning and maintenance occupations,24,Subgroup,"Full-time, year-round",No,S2412,36937,915
+State,Wisconsin,55,2020,Women,1,Building and grounds cleaning and maintenance occupations,24,Subgroup,"Full-time, year-round",No,S2412,26019,597
+State,Wisconsin,55,2020,Total,3,Personal care and service occupations,25,Subgroup,"Full-time, year-round",Yes,S2412,28815,1404
+State,Wisconsin,55,2020,Men,2,Personal care and service occupations,25,Subgroup,"Full-time, year-round",No,S2412,35720,1370
+State,Wisconsin,55,2020,Women,1,Personal care and service occupations,25,Subgroup,"Full-time, year-round",No,S2412,26905,576
+State,Wisconsin,55,2020,Total,3,Sales and office occupations,26,Major group,"Full-time, year-round",Yes,S2412,42431,239
+State,Wisconsin,55,2020,Men,2,Sales and office occupations,26,Major group,"Full-time, year-round",No,S2412,52949,570
+State,Wisconsin,55,2020,Women,1,Sales and office occupations,26,Major group,"Full-time, year-round",No,S2412,38714,287
+State,Wisconsin,55,2020,Total,3,Sales and related occupations,27,Subgroup,"Full-time, year-round",Yes,S2412,50658,574
+State,Wisconsin,55,2020,Men,2,Sales and related occupations,27,Subgroup,"Full-time, year-round",No,S2412,57644,1289
+State,Wisconsin,55,2020,Women,1,Sales and related occupations,27,Subgroup,"Full-time, year-round",No,S2412,39497,1238
+State,Wisconsin,55,2020,Total,3,Office and administrative support occupations,28,Subgroup,"Full-time, year-round",Yes,S2412,39999,250
+State,Wisconsin,55,2020,Men,2,Office and administrative support occupations,28,Subgroup,"Full-time, year-round",No,S2412,45891,830
+State,Wisconsin,55,2020,Women,1,Office and administrative support occupations,28,Subgroup,"Full-time, year-round",No,S2412,38565,295
+State,Wisconsin,55,2020,Total,3,"Natural resources, construction, and maintenance occupations",29,Major group,"Full-time, year-round",Yes,S2412,50424,313
+State,Wisconsin,55,2020,Men,2,"Natural resources, construction, and maintenance occupations",29,Major group,"Full-time, year-round",No,S2412,50871,315
+State,Wisconsin,55,2020,Women,1,"Natural resources, construction, and maintenance occupations",29,Major group,"Full-time, year-round",No,S2412,35577,1632
+State,Wisconsin,55,2020,Total,3,"Farming, fishing, and forestry occupations",30,Subgroup,"Full-time, year-round",Yes,S2412,34797,1235
+State,Wisconsin,55,2020,Men,2,"Farming, fishing, and forestry occupations",30,Subgroup,"Full-time, year-round",No,S2412,36479,878
+State,Wisconsin,55,2020,Women,1,"Farming, fishing, and forestry occupations",30,Subgroup,"Full-time, year-round",No,S2412,25997,1495
+State,Wisconsin,55,2020,Total,3,Construction and extraction occupations,31,Subgroup,"Full-time, year-round",Yes,S2412,51686,442
+State,Wisconsin,55,2020,Men,2,Construction and extraction occupations,31,Subgroup,"Full-time, year-round",No,S2412,51878,446
+State,Wisconsin,55,2020,Women,1,Construction and extraction occupations,31,Subgroup,"Full-time, year-round",No,S2412,40200,2204
+State,Wisconsin,55,2020,Total,3,"Installation, maintenance, and repair occupations",32,Subgroup,"Full-time, year-round",Yes,S2412,51370,434
+State,Wisconsin,55,2020,Men,2,"Installation, maintenance, and repair occupations",32,Subgroup,"Full-time, year-round",No,S2412,51621,475
+State,Wisconsin,55,2020,Women,1,"Installation, maintenance, and repair occupations",32,Subgroup,"Full-time, year-round",No,S2412,41367,2582
+State,Wisconsin,55,2020,Total,3,"Production, transportation, and material moving occupations",33,Major group,"Full-time, year-round",Yes,S2412,41857,231
+State,Wisconsin,55,2020,Men,2,"Production, transportation, and material moving occupations",33,Major group,"Full-time, year-round",No,S2412,44850,285
+State,Wisconsin,55,2020,Women,1,"Production, transportation, and material moving occupations",33,Major group,"Full-time, year-round",No,S2412,32586,471
+State,Wisconsin,55,2020,Total,3,Production occupations,34,Subgroup,"Full-time, year-round",Yes,S2412,42237,269
+State,Wisconsin,55,2020,Men,2,Production occupations,34,Subgroup,"Full-time, year-round",No,S2412,45828,357
+State,Wisconsin,55,2020,Women,1,Production occupations,34,Subgroup,"Full-time, year-round",No,S2412,33141,576
+State,Wisconsin,55,2020,Total,3,Transportation occupations,35,Subgroup,"Full-time, year-round",Yes,S2412,50162,537
+State,Wisconsin,55,2020,Men,2,Transportation occupations,35,Subgroup,"Full-time, year-round",No,S2412,50878,467
+State,Wisconsin,55,2020,Women,1,Transportation occupations,35,Subgroup,"Full-time, year-round",No,S2412,37568,2344
+State,Wisconsin,55,2020,Total,3,Material moving occupations,36,Subgroup,"Full-time, year-round",Yes,S2412,35581,510
+State,Wisconsin,55,2020,Men,2,Material moving occupations,36,Subgroup,"Full-time, year-round",No,S2412,37347,549
+State,Wisconsin,55,2020,Women,1,Material moving occupations,36,Subgroup,"Full-time, year-round",No,S2412,31116,533
+State,Wisconsin,55,2021,Total,3,All occupations,1,Total,All workers,Yes,S2411,41972,155
+State,Wisconsin,55,2021,Men,2,All occupations,1,Total,All workers,Yes,S2411,49524,261
+State,Wisconsin,55,2021,Women,1,All occupations,1,Total,All workers,Yes,S2411,34897,210
+State,Wisconsin,55,2021,Total,3,"Management, business, science, and arts occupations",2,Major group,All workers,Yes,S2411,59501,356
+State,Wisconsin,55,2021,Men,2,"Management, business, science, and arts occupations",2,Major group,All workers,No,S2411,71682,634
+State,Wisconsin,55,2021,Women,1,"Management, business, science, and arts occupations",2,Major group,All workers,No,S2411,51938,337
+State,Wisconsin,55,2021,Total,3,"Management, business, and financial occupations",3,Subgroup,All workers,Yes,S2411,66275,446
+State,Wisconsin,55,2021,Men,2,"Management, business, and financial occupations",3,Subgroup,All workers,No,S2411,77405,835
+State,Wisconsin,55,2021,Women,1,"Management, business, and financial occupations",3,Subgroup,All workers,No,S2411,56878,598
+State,Wisconsin,55,2021,Total,3,Management occupations,4,Detail,All workers,Yes,S2411,69584,801
+State,Wisconsin,55,2021,Men,2,Management occupations,4,Detail,All workers,No,S2411,79924,1230
+State,Wisconsin,55,2021,Women,1,Management occupations,4,Detail,All workers,No,S2411,58173,1024
+State,Wisconsin,55,2021,Total,3,Business and financial operations occupations,5,Detail,All workers,Yes,S2411,62111,748
+State,Wisconsin,55,2021,Men,2,Business and financial operations occupations,5,Detail,All workers,No,S2411,72101,1494
+State,Wisconsin,55,2021,Women,1,Business and financial operations occupations,5,Detail,All workers,No,S2411,55772,721
+State,Wisconsin,55,2021,Total,3,"Computer, engineering, and science occupations",6,Subgroup,All workers,Yes,S2411,71862,820
+State,Wisconsin,55,2021,Men,2,"Computer, engineering, and science occupations",6,Subgroup,All workers,No,S2411,75658,815
+State,Wisconsin,55,2021,Women,1,"Computer, engineering, and science occupations",6,Subgroup,All workers,No,S2411,61314,1472
+State,Wisconsin,55,2021,Total,3,Computer and mathematical occupations,7,Detail,All workers,Yes,S2411,76107,1100
+State,Wisconsin,55,2021,Men,2,Computer and mathematical occupations,7,Detail,All workers,No,S2411,78936,1287
+State,Wisconsin,55,2021,Women,1,Computer and mathematical occupations,7,Detail,All workers,No,S2411,66806,1890
+State,Wisconsin,55,2021,Total,3,Architecture and engineering occupations,8,Detail,All workers,Yes,S2411,75006,1030
+State,Wisconsin,55,2021,Men,2,Architecture and engineering occupations,8,Detail,All workers,No,S2411,76644,978
+State,Wisconsin,55,2021,Women,1,Architecture and engineering occupations,8,Detail,All workers,No,S2411,63889,2854
+State,Wisconsin,55,2021,Total,3,"Life, physical, and social science occupations",9,Detail,All workers,Yes,S2411,55308,1516
+State,Wisconsin,55,2021,Men,2,"Life, physical, and social science occupations",9,Detail,All workers,No,S2411,57657,1914
+State,Wisconsin,55,2021,Women,1,"Life, physical, and social science occupations",9,Detail,All workers,No,S2411,53531,1507
+State,Wisconsin,55,2021,Total,3,"Education, legal, community service, arts, and media occupations",10,Subgroup,All workers,Yes,S2411,45097,466
+State,Wisconsin,55,2021,Men,2,"Education, legal, community service, arts, and media occupations",10,Subgroup,All workers,No,S2411,53407,912
+State,Wisconsin,55,2021,Women,1,"Education, legal, community service, arts, and media occupations",10,Subgroup,All workers,No,S2411,42288,582
+State,Wisconsin,55,2021,Total,3,Community and social service occupations,11,Detail,All workers,Yes,S2411,45929,812
+State,Wisconsin,55,2021,Men,2,Community and social service occupations,11,Detail,All workers,No,S2411,47548,1662
+State,Wisconsin,55,2021,Women,1,Community and social service occupations,11,Detail,All workers,No,S2411,45407,890
+State,Wisconsin,55,2021,Total,3,Legal occupations,12,Detail,All workers,Yes,S2411,71035,4264
+State,Wisconsin,55,2021,Men,2,Legal occupations,12,Detail,All workers,No,S2411,107785,8004
+State,Wisconsin,55,2021,Women,1,Legal occupations,12,Detail,All workers,No,S2411,54528,2581
+State,Wisconsin,55,2021,Total,3,"Educational instruction, and library occupations",13,Detail,All workers,Yes,S2411,44423,581
+State,Wisconsin,55,2021,Men,2,"Educational instruction, and library occupations",13,Detail,All workers,No,S2411,53905,1103
+State,Wisconsin,55,2021,Women,1,"Educational instruction, and library occupations",13,Detail,All workers,No,S2411,40999,773
+State,Wisconsin,55,2021,Total,3,"Arts, design, entertainment, sports, and media occupations",14,Detail,All workers,Yes,S2411,39614,1416
+State,Wisconsin,55,2021,Men,2,"Arts, design, entertainment, sports, and media occupations",14,Detail,All workers,No,S2411,45632,2117
+State,Wisconsin,55,2021,Women,1,"Arts, design, entertainment, sports, and media occupations",14,Detail,All workers,No,S2411,33060,2095
+State,Wisconsin,55,2021,Total,3,Healthcare practitioners and technical occupations,15,Subgroup,All workers,Yes,S2411,60187,581
+State,Wisconsin,55,2021,Men,2,Healthcare practitioners and technical occupations,15,Subgroup,All workers,No,S2411,81742,4166
+State,Wisconsin,55,2021,Women,1,Healthcare practitioners and technical occupations,15,Subgroup,All workers,No,S2411,56343,629
+State,Wisconsin,55,2021,Total,3,Health diagnosing and treating practitioners and other technical occupations,16,Detail,All workers,Yes,S2411,68624,665
+State,Wisconsin,55,2021,Men,2,Health diagnosing and treating practitioners and other technical occupations,16,Detail,All workers,No,S2411,108606,5277
+State,Wisconsin,55,2021,Women,1,Health diagnosing and treating practitioners and other technical occupations,16,Detail,All workers,No,S2411,65274,548
+State,Wisconsin,55,2021,Total,3,Health technologists and technicians,17,Detail,All workers,Yes,S2411,40694,650
+State,Wisconsin,55,2021,Men,2,Health technologists and technicians,17,Detail,All workers,No,S2411,47130,2775
+State,Wisconsin,55,2021,Women,1,Health technologists and technicians,17,Detail,All workers,No,S2411,39500,805
+State,Wisconsin,55,2021,Total,3,Service occupations,18,Major group,All workers,Yes,S2411,20605,204
+State,Wisconsin,55,2021,Men,2,Service occupations,18,Major group,All workers,No,S2411,25774,414
+State,Wisconsin,55,2021,Women,1,Service occupations,18,Major group,All workers,No,S2411,18114,336
+State,Wisconsin,55,2021,Total,3,Healthcare support occupations,19,Subgroup,All workers,Yes,S2411,25075,379
+State,Wisconsin,55,2021,Men,2,Healthcare support occupations,19,Subgroup,All workers,No,S2411,26480,889
+State,Wisconsin,55,2021,Women,1,Healthcare support occupations,19,Subgroup,All workers,No,S2411,24792,533
+State,Wisconsin,55,2021,Total,3,Protective service occupations,20,Subgroup,All workers,Yes,S2411,53533,941
+State,Wisconsin,55,2021,Men,2,Protective service occupations,20,Subgroup,All workers,No,S2411,57370,1571
+State,Wisconsin,55,2021,Women,1,Protective service occupations,20,Subgroup,All workers,No,S2411,40075,2849
+State,Wisconsin,55,2021,Total,3,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,All workers,Yes,S2411,32617,1758
+State,Wisconsin,55,2021,Men,2,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,All workers,No,S2411,37432,2985
+State,Wisconsin,55,2021,Women,1,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,All workers,No,S2411,20432,4432
+State,Wisconsin,55,2021,Total,3,Law enforcement workers including supervisors,22,Detail,All workers,Yes,S2411,65399,1258
+State,Wisconsin,55,2021,Men,2,Law enforcement workers including supervisors,22,Detail,All workers,No,S2411,67835,1578
+State,Wisconsin,55,2021,Women,1,Law enforcement workers including supervisors,22,Detail,All workers,No,S2411,57125,3901
+State,Wisconsin,55,2021,Total,3,Food preparation and serving related occupations,23,Subgroup,All workers,Yes,S2411,13021,346
+State,Wisconsin,55,2021,Men,2,Food preparation and serving related occupations,23,Subgroup,All workers,No,S2411,14966,623
+State,Wisconsin,55,2021,Women,1,Food preparation and serving related occupations,23,Subgroup,All workers,No,S2411,11978,334
+State,Wisconsin,55,2021,Total,3,Building and grounds cleaning and maintenance occupations,24,Subgroup,All workers,Yes,S2411,23159,843
+State,Wisconsin,55,2021,Men,2,Building and grounds cleaning and maintenance occupations,24,Subgroup,All workers,No,S2411,29640,1031
+State,Wisconsin,55,2021,Women,1,Building and grounds cleaning and maintenance occupations,24,Subgroup,All workers,No,S2411,16928,938
+State,Wisconsin,55,2021,Total,3,Personal care and service occupations,25,Subgroup,All workers,Yes,S2411,17358,749
+State,Wisconsin,55,2021,Men,2,Personal care and service occupations,25,Subgroup,All workers,No,S2411,20141,2852
+State,Wisconsin,55,2021,Women,1,Personal care and service occupations,25,Subgroup,All workers,No,S2411,17126,661
+State,Wisconsin,55,2021,Total,3,Sales and office occupations,26,Major group,All workers,Yes,S2411,35752,280
+State,Wisconsin,55,2021,Men,2,Sales and office occupations,26,Major group,All workers,No,S2411,45184,798
+State,Wisconsin,55,2021,Women,1,Sales and office occupations,26,Major group,All workers,No,S2411,32519,248
+State,Wisconsin,55,2021,Total,3,Sales and related occupations,27,Subgroup,All workers,Yes,S2411,36002,807
+State,Wisconsin,55,2021,Men,2,Sales and related occupations,27,Subgroup,All workers,No,S2411,50791,1125
+State,Wisconsin,55,2021,Women,1,Sales and related occupations,27,Subgroup,All workers,No,S2411,24846,740
+State,Wisconsin,55,2021,Total,3,Office and administrative support occupations,28,Subgroup,All workers,Yes,S2411,35670,243
+State,Wisconsin,55,2021,Men,2,Office and administrative support occupations,28,Subgroup,All workers,No,S2411,39778,814
+State,Wisconsin,55,2021,Women,1,Office and administrative support occupations,28,Subgroup,All workers,No,S2411,34890,244
+State,Wisconsin,55,2021,Total,3,"Natural resources, construction, and maintenance occupations",29,Major group,All workers,Yes,S2411,47284,613
+State,Wisconsin,55,2021,Men,2,"Natural resources, construction, and maintenance occupations",29,Major group,All workers,No,S2411,48550,599
+State,Wisconsin,55,2021,Women,1,"Natural resources, construction, and maintenance occupations",29,Major group,All workers,No,S2411,27955,1546
+State,Wisconsin,55,2021,Total,3,"Farming, fishing, and forestry occupations",30,Subgroup,All workers,Yes,S2411,27600,1325
+State,Wisconsin,55,2021,Men,2,"Farming, fishing, and forestry occupations",30,Subgroup,All workers,No,S2411,32706,1093
+State,Wisconsin,55,2021,Women,1,"Farming, fishing, and forestry occupations",30,Subgroup,All workers,No,S2411,17761,1965
+State,Wisconsin,55,2021,Total,3,Construction and extraction occupations,31,Subgroup,All workers,Yes,S2411,48914,805
+State,Wisconsin,55,2021,Men,2,Construction and extraction occupations,31,Subgroup,All workers,No,S2411,49461,824
+State,Wisconsin,55,2021,Women,1,Construction and extraction occupations,31,Subgroup,All workers,No,S2411,35173,4440
+State,Wisconsin,55,2021,Total,3,"Installation, maintenance, and repair occupations",32,Subgroup,All workers,Yes,S2411,51004,730
+State,Wisconsin,55,2021,Men,2,"Installation, maintenance, and repair occupations",32,Subgroup,All workers,No,S2411,51404,768
+State,Wisconsin,55,2021,Women,1,"Installation, maintenance, and repair occupations",32,Subgroup,All workers,No,S2411,41115,3192
+State,Wisconsin,55,2021,Total,3,"Production, transportation, and material moving occupations",33,Major group,All workers,Yes,S2411,37916,297
+State,Wisconsin,55,2021,Men,2,"Production, transportation, and material moving occupations",33,Major group,All workers,No,S2411,41667,262
+State,Wisconsin,55,2021,Women,1,"Production, transportation, and material moving occupations",33,Major group,All workers,No,S2411,28967,439
+State,Wisconsin,55,2021,Total,3,Production occupations,34,Subgroup,All workers,Yes,S2411,41320,335
+State,Wisconsin,55,2021,Men,2,Production occupations,34,Subgroup,All workers,No,S2411,45059,391
+State,Wisconsin,55,2021,Women,1,Production occupations,34,Subgroup,All workers,No,S2411,31563,433
+State,Wisconsin,55,2021,Total,3,Transportation occupations,35,Subgroup,All workers,Yes,S2411,41967,745
+State,Wisconsin,55,2021,Men,2,Transportation occupations,35,Subgroup,All workers,No,S2411,44543,628
+State,Wisconsin,55,2021,Women,1,Transportation occupations,35,Subgroup,All workers,No,S2411,21376,1124
+State,Wisconsin,55,2021,Total,3,Material moving occupations,36,Subgroup,All workers,Yes,S2411,28184,675
+State,Wisconsin,55,2021,Men,2,Material moving occupations,36,Subgroup,All workers,No,S2411,30446,579
+State,Wisconsin,55,2021,Women,1,Material moving occupations,36,Subgroup,All workers,No,S2411,24312,1223
+State,Wisconsin,55,2021,Total,3,All occupations,1,Total,"Full-time, year-round",Yes,S2412,52245,209
+State,Wisconsin,55,2021,Men,2,All occupations,1,Total,"Full-time, year-round",Yes,S2412,56901,243
+State,Wisconsin,55,2021,Women,1,All occupations,1,Total,"Full-time, year-round",Yes,S2412,45312,266
+State,Wisconsin,55,2021,Total,3,"Management, business, science, and arts occupations",2,Major group,"Full-time, year-round",Yes,S2412,67192,326
+State,Wisconsin,55,2021,Men,2,"Management, business, science, and arts occupations",2,Major group,"Full-time, year-round",No,S2412,77796,544
+State,Wisconsin,55,2021,Women,1,"Management, business, science, and arts occupations",2,Major group,"Full-time, year-round",No,S2412,59376,427
+State,Wisconsin,55,2021,Total,3,"Management, business, and financial occupations",3,Subgroup,"Full-time, year-round",Yes,S2412,72249,629
+State,Wisconsin,55,2021,Men,2,"Management, business, and financial occupations",3,Subgroup,"Full-time, year-round",No,S2412,82715,785
+State,Wisconsin,55,2021,Women,1,"Management, business, and financial occupations",3,Subgroup,"Full-time, year-round",No,S2412,62947,615
+State,Wisconsin,55,2021,Total,3,Management occupations,4,Detail,"Full-time, year-round",Yes,S2412,75780,892
+State,Wisconsin,55,2021,Men,2,Management occupations,4,Detail,"Full-time, year-round",No,S2412,84764,1103
+State,Wisconsin,55,2021,Women,1,Management occupations,4,Detail,"Full-time, year-round",No,S2412,64969,919
+State,Wisconsin,55,2021,Total,3,Business and financial operations occupations,5,Detail,"Full-time, year-round",Yes,S2412,66507,761
+State,Wisconsin,55,2021,Men,2,Business and financial operations occupations,5,Detail,"Full-time, year-round",No,S2412,77518,1518
+State,Wisconsin,55,2021,Women,1,Business and financial operations occupations,5,Detail,"Full-time, year-round",No,S2412,60337,927
+State,Wisconsin,55,2021,Total,3,"Computer, engineering, and science occupations",6,Subgroup,"Full-time, year-round",Yes,S2412,76706,720
+State,Wisconsin,55,2021,Men,2,"Computer, engineering, and science occupations",6,Subgroup,"Full-time, year-round",No,S2412,79661,754
+State,Wisconsin,55,2021,Women,1,"Computer, engineering, and science occupations",6,Subgroup,"Full-time, year-round",No,S2412,66471,1284
+State,Wisconsin,55,2021,Total,3,Computer and mathematical occupations,7,Detail,"Full-time, year-round",Yes,S2412,80694,1109
+State,Wisconsin,55,2021,Men,2,Computer and mathematical occupations,7,Detail,"Full-time, year-round",No,S2412,83449,1236
+State,Wisconsin,55,2021,Women,1,Computer and mathematical occupations,7,Detail,"Full-time, year-round",No,S2412,72153,2572
+State,Wisconsin,55,2021,Total,3,Architecture and engineering occupations,8,Detail,"Full-time, year-round",Yes,S2412,78287,990
+State,Wisconsin,55,2021,Men,2,Architecture and engineering occupations,8,Detail,"Full-time, year-round",No,S2412,79434,992
+State,Wisconsin,55,2021,Women,1,Architecture and engineering occupations,8,Detail,"Full-time, year-round",No,S2412,69734,4002
+State,Wisconsin,55,2021,Total,3,"Life, physical, and social science occupations",9,Detail,"Full-time, year-round",Yes,S2412,60952,1594
+State,Wisconsin,55,2021,Men,2,"Life, physical, and social science occupations",9,Detail,"Full-time, year-round",No,S2412,63156,1832
+State,Wisconsin,55,2021,Women,1,"Life, physical, and social science occupations",9,Detail,"Full-time, year-round",No,S2412,59220,2188
+State,Wisconsin,55,2021,Total,3,"Education, legal, community service, arts, and media occupations",10,Subgroup,"Full-time, year-round",Yes,S2412,53690,499
+State,Wisconsin,55,2021,Men,2,"Education, legal, community service, arts, and media occupations",10,Subgroup,"Full-time, year-round",No,S2412,61688,1160
+State,Wisconsin,55,2021,Women,1,"Education, legal, community service, arts, and media occupations",10,Subgroup,"Full-time, year-round",No,S2412,50671,526
+State,Wisconsin,55,2021,Total,3,Community and social service occupations,11,Detail,"Full-time, year-round",Yes,S2412,50982,558
+State,Wisconsin,55,2021,Men,2,Community and social service occupations,11,Detail,"Full-time, year-round",No,S2412,53061,1594
+State,Wisconsin,55,2021,Women,1,Community and social service occupations,11,Detail,"Full-time, year-round",No,S2412,50361,667
+State,Wisconsin,55,2021,Total,3,Legal occupations,12,Detail,"Full-time, year-round",Yes,S2412,79757,5046
+State,Wisconsin,55,2021,Men,2,Legal occupations,12,Detail,"Full-time, year-round",No,S2412,117121,9137
+State,Wisconsin,55,2021,Women,1,Legal occupations,12,Detail,"Full-time, year-round",No,S2412,58931,2231
+State,Wisconsin,55,2021,Total,3,"Educational instruction, and library occupations",13,Detail,"Full-time, year-round",Yes,S2412,52947,704
+State,Wisconsin,55,2021,Men,2,"Educational instruction, and library occupations",13,Detail,"Full-time, year-round",No,S2412,61085,1289
+State,Wisconsin,55,2021,Women,1,"Educational instruction, and library occupations",13,Detail,"Full-time, year-round",No,S2412,50135,744
+State,Wisconsin,55,2021,Total,3,"Arts, design, entertainment, sports, and media occupations",14,Detail,"Full-time, year-round",Yes,S2412,53797,1390
+State,Wisconsin,55,2021,Men,2,"Arts, design, entertainment, sports, and media occupations",14,Detail,"Full-time, year-round",No,S2412,58059,2085
+State,Wisconsin,55,2021,Women,1,"Arts, design, entertainment, sports, and media occupations",14,Detail,"Full-time, year-round",No,S2412,48545,2297
+State,Wisconsin,55,2021,Total,3,Healthcare practitioners and technical occupations,15,Subgroup,"Full-time, year-round",Yes,S2412,67990,637
+State,Wisconsin,55,2021,Men,2,Healthcare practitioners and technical occupations,15,Subgroup,"Full-time, year-round",No,S2412,90909,5054
+State,Wisconsin,55,2021,Women,1,Healthcare practitioners and technical occupations,15,Subgroup,"Full-time, year-round",No,S2412,65426,575
+State,Wisconsin,55,2021,Total,3,Health diagnosing and treating practitioners and other technical occupations,16,Detail,"Full-time, year-round",Yes,S2412,77477,886
+State,Wisconsin,55,2021,Men,2,Health diagnosing and treating practitioners and other technical occupations,16,Detail,"Full-time, year-round",No,S2412,123848,8245
+State,Wisconsin,55,2021,Women,1,Health diagnosing and treating practitioners and other technical occupations,16,Detail,"Full-time, year-round",No,S2412,72650,938
+State,Wisconsin,55,2021,Total,3,Health technologists and technicians,17,Detail,"Full-time, year-round",Yes,S2412,45709,937
+State,Wisconsin,55,2021,Men,2,Health technologists and technicians,17,Detail,"Full-time, year-round",No,S2412,53848,1762
+State,Wisconsin,55,2021,Women,1,Health technologists and technicians,17,Detail,"Full-time, year-round",No,S2412,44380,848
+State,Wisconsin,55,2021,Total,3,Service occupations,18,Major group,"Full-time, year-round",Yes,S2412,33222,302
+State,Wisconsin,55,2021,Men,2,Service occupations,18,Major group,"Full-time, year-round",No,S2412,40929,739
+State,Wisconsin,55,2021,Women,1,Service occupations,18,Major group,"Full-time, year-round",No,S2412,29604,325
+State,Wisconsin,55,2021,Total,3,Healthcare support occupations,19,Subgroup,"Full-time, year-round",Yes,S2412,31893,434
+State,Wisconsin,55,2021,Men,2,Healthcare support occupations,19,Subgroup,"Full-time, year-round",No,S2412,35202,1213
+State,Wisconsin,55,2021,Women,1,Healthcare support occupations,19,Subgroup,"Full-time, year-round",No,S2412,31530,458
+State,Wisconsin,55,2021,Total,3,Protective service occupations,20,Subgroup,"Full-time, year-round",Yes,S2412,62553,1207
+State,Wisconsin,55,2021,Men,2,Protective service occupations,20,Subgroup,"Full-time, year-round",No,S2412,65440,1301
+State,Wisconsin,55,2021,Women,1,Protective service occupations,20,Subgroup,"Full-time, year-round",No,S2412,51911,2553
+State,Wisconsin,55,2021,Total,3,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,"Full-time, year-round",Yes,S2412,47397,2266
+State,Wisconsin,55,2021,Men,2,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,"Full-time, year-round",No,S2412,51293,3390
+State,Wisconsin,55,2021,Women,1,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,"Full-time, year-round",No,S2412,40859,3823
+State,Wisconsin,55,2021,Total,3,Law enforcement workers including supervisors,22,Detail,"Full-time, year-round",Yes,S2412,67631,1425
+State,Wisconsin,55,2021,Men,2,Law enforcement workers including supervisors,22,Detail,"Full-time, year-round",No,S2412,70245,1204
+State,Wisconsin,55,2021,Women,1,Law enforcement workers including supervisors,22,Detail,"Full-time, year-round",No,S2412,60343,3553
+State,Wisconsin,55,2021,Total,3,Food preparation and serving related occupations,23,Subgroup,"Full-time, year-round",Yes,S2412,26362,358
+State,Wisconsin,55,2021,Men,2,Food preparation and serving related occupations,23,Subgroup,"Full-time, year-round",No,S2412,27549,779
+State,Wisconsin,55,2021,Women,1,Food preparation and serving related occupations,23,Subgroup,"Full-time, year-round",No,S2412,25228,496
+State,Wisconsin,55,2021,Total,3,Building and grounds cleaning and maintenance occupations,24,Subgroup,"Full-time, year-round",Yes,S2412,34522,578
+State,Wisconsin,55,2021,Men,2,Building and grounds cleaning and maintenance occupations,24,Subgroup,"Full-time, year-round",No,S2412,39336,900
+State,Wisconsin,55,2021,Women,1,Building and grounds cleaning and maintenance occupations,24,Subgroup,"Full-time, year-round",No,S2412,27409,784
+State,Wisconsin,55,2021,Total,3,Personal care and service occupations,25,Subgroup,"Full-time, year-round",Yes,S2412,30192,774
+State,Wisconsin,55,2021,Men,2,Personal care and service occupations,25,Subgroup,"Full-time, year-round",No,S2412,37818,1936
+State,Wisconsin,55,2021,Women,1,Personal care and service occupations,25,Subgroup,"Full-time, year-round",No,S2412,28225,1029
+State,Wisconsin,55,2021,Total,3,Sales and office occupations,26,Major group,"Full-time, year-round",Yes,S2412,44485,263
+State,Wisconsin,55,2021,Men,2,Sales and office occupations,26,Major group,"Full-time, year-round",No,S2412,55233,604
+State,Wisconsin,55,2021,Women,1,Sales and office occupations,26,Major group,"Full-time, year-round",No,S2412,40697,218
+State,Wisconsin,55,2021,Total,3,Sales and related occupations,27,Subgroup,"Full-time, year-round",Yes,S2412,53343,487
+State,Wisconsin,55,2021,Men,2,Sales and related occupations,27,Subgroup,"Full-time, year-round",No,S2412,60632,1408
+State,Wisconsin,55,2021,Women,1,Sales and related occupations,27,Subgroup,"Full-time, year-round",No,S2412,41830,788
+State,Wisconsin,55,2021,Total,3,Office and administrative support occupations,28,Subgroup,"Full-time, year-round",Yes,S2412,41662,220
+State,Wisconsin,55,2021,Men,2,Office and administrative support occupations,28,Subgroup,"Full-time, year-round",No,S2412,48024,1001
+State,Wisconsin,55,2021,Women,1,Office and administrative support occupations,28,Subgroup,"Full-time, year-round",No,S2412,40475,211
+State,Wisconsin,55,2021,Total,3,"Natural resources, construction, and maintenance occupations",29,Major group,"Full-time, year-round",Yes,S2412,52611,405
+State,Wisconsin,55,2021,Men,2,"Natural resources, construction, and maintenance occupations",29,Major group,"Full-time, year-round",No,S2412,53198,408
+State,Wisconsin,55,2021,Women,1,"Natural resources, construction, and maintenance occupations",29,Major group,"Full-time, year-round",No,S2412,37687,1757
+State,Wisconsin,55,2021,Total,3,"Farming, fishing, and forestry occupations",30,Subgroup,"Full-time, year-round",Yes,S2412,36729,1202
+State,Wisconsin,55,2021,Men,2,"Farming, fishing, and forestry occupations",30,Subgroup,"Full-time, year-round",No,S2412,38472,819
+State,Wisconsin,55,2021,Women,1,"Farming, fishing, and forestry occupations",30,Subgroup,"Full-time, year-round",No,S2412,27633,2370
+State,Wisconsin,55,2021,Total,3,Construction and extraction occupations,31,Subgroup,"Full-time, year-round",Yes,S2412,53940,580
+State,Wisconsin,55,2021,Men,2,Construction and extraction occupations,31,Subgroup,"Full-time, year-round",No,S2412,54186,571
+State,Wisconsin,55,2021,Women,1,Construction and extraction occupations,31,Subgroup,"Full-time, year-round",No,S2412,41688,4022
+State,Wisconsin,55,2021,Total,3,"Installation, maintenance, and repair occupations",32,Subgroup,"Full-time, year-round",Yes,S2412,53973,590
+State,Wisconsin,55,2021,Men,2,"Installation, maintenance, and repair occupations",32,Subgroup,"Full-time, year-round",No,S2412,54336,605
+State,Wisconsin,55,2021,Women,1,"Installation, maintenance, and repair occupations",32,Subgroup,"Full-time, year-round",No,S2412,44486,2319
+State,Wisconsin,55,2021,Total,3,"Production, transportation, and material moving occupations",33,Major group,"Full-time, year-round",Yes,S2412,43963,246
+State,Wisconsin,55,2021,Men,2,"Production, transportation, and material moving occupations",33,Major group,"Full-time, year-round",No,S2412,47013,294
+State,Wisconsin,55,2021,Women,1,"Production, transportation, and material moving occupations",33,Major group,"Full-time, year-round",No,S2412,34851,475
+State,Wisconsin,55,2021,Total,3,Production occupations,34,Subgroup,"Full-time, year-round",Yes,S2412,44579,307
+State,Wisconsin,55,2021,Men,2,Production occupations,34,Subgroup,"Full-time, year-round",No,S2412,48054,436
+State,Wisconsin,55,2021,Women,1,Production occupations,34,Subgroup,"Full-time, year-round",No,S2412,35640,548
+State,Wisconsin,55,2021,Total,3,Transportation occupations,35,Subgroup,"Full-time, year-round",Yes,S2412,52165,757
+State,Wisconsin,55,2021,Men,2,Transportation occupations,35,Subgroup,"Full-time, year-round",No,S2412,53081,580
+State,Wisconsin,55,2021,Women,1,Transportation occupations,35,Subgroup,"Full-time, year-round",No,S2412,38465,1815
+State,Wisconsin,55,2021,Total,3,Material moving occupations,36,Subgroup,"Full-time, year-round",Yes,S2412,37386,510
+State,Wisconsin,55,2021,Men,2,Material moving occupations,36,Subgroup,"Full-time, year-round",No,S2412,39390,566
+State,Wisconsin,55,2021,Women,1,Material moving occupations,36,Subgroup,"Full-time, year-round",No,S2412,32327,690
+State,Wisconsin,55,2022,Total,3,All occupations,1,Total,All workers,Yes,S2411,45699,146
+State,Wisconsin,55,2022,Men,2,All occupations,1,Total,All workers,Yes,S2411,53281,283
+State,Wisconsin,55,2022,Women,1,All occupations,1,Total,All workers,Yes,S2411,38143,230
+State,Wisconsin,55,2022,Total,3,"Management, business, science, and arts occupations",2,Major group,All workers,Yes,S2411,64151,356
+State,Wisconsin,55,2022,Men,2,"Management, business, science, and arts occupations",2,Major group,All workers,No,S2411,77241,602
+State,Wisconsin,55,2022,Women,1,"Management, business, science, and arts occupations",2,Major group,All workers,No,S2411,55883,341
+State,Wisconsin,55,2022,Total,3,"Management, business, and financial occupations",3,Subgroup,All workers,Yes,S2411,71470,611
+State,Wisconsin,55,2022,Men,2,"Management, business, and financial occupations",3,Subgroup,All workers,No,S2411,83372,1006
+State,Wisconsin,55,2022,Women,1,"Management, business, and financial occupations",3,Subgroup,All workers,No,S2411,61498,723
+State,Wisconsin,55,2022,Total,3,Management occupations,4,Detail,All workers,Yes,S2411,74879,1000
+State,Wisconsin,55,2022,Men,2,Management occupations,4,Detail,All workers,No,S2411,86229,1322
+State,Wisconsin,55,2022,Women,1,Management occupations,4,Detail,All workers,No,S2411,62318,1142
+State,Wisconsin,55,2022,Total,3,Business and financial operations occupations,5,Detail,All workers,Yes,S2411,67321,716
+State,Wisconsin,55,2022,Men,2,Business and financial operations occupations,5,Detail,All workers,No,S2411,77380,1601
+State,Wisconsin,55,2022,Women,1,Business and financial operations occupations,5,Detail,All workers,No,S2411,60772,912
+State,Wisconsin,55,2022,Total,3,"Computer, engineering, and science occupations",6,Subgroup,All workers,Yes,S2411,77246,859
+State,Wisconsin,55,2022,Men,2,"Computer, engineering, and science occupations",6,Subgroup,All workers,No,S2411,81438,1074
+State,Wisconsin,55,2022,Women,1,"Computer, engineering, and science occupations",6,Subgroup,All workers,No,S2411,66359,2001
+State,Wisconsin,55,2022,Total,3,Computer and mathematical occupations,7,Detail,All workers,Yes,S2411,82811,1343
+State,Wisconsin,55,2022,Men,2,Computer and mathematical occupations,7,Detail,All workers,No,S2411,85360,1785
+State,Wisconsin,55,2022,Women,1,Computer and mathematical occupations,7,Detail,All workers,No,S2411,74763,2165
+State,Wisconsin,55,2022,Total,3,Architecture and engineering occupations,8,Detail,All workers,Yes,S2411,80243,1043
+State,Wisconsin,55,2022,Men,2,Architecture and engineering occupations,8,Detail,All workers,No,S2411,82240,1075
+State,Wisconsin,55,2022,Women,1,Architecture and engineering occupations,8,Detail,All workers,No,S2411,69599,2341
+State,Wisconsin,55,2022,Total,3,"Life, physical, and social science occupations",9,Detail,All workers,Yes,S2411,59154,1204
+State,Wisconsin,55,2022,Men,2,"Life, physical, and social science occupations",9,Detail,All workers,No,S2411,62320,2326
+State,Wisconsin,55,2022,Women,1,"Life, physical, and social science occupations",9,Detail,All workers,No,S2411,56996,1974
+State,Wisconsin,55,2022,Total,3,"Education, legal, community service, arts, and media occupations",10,Subgroup,All workers,Yes,S2411,48494,552
+State,Wisconsin,55,2022,Men,2,"Education, legal, community service, arts, and media occupations",10,Subgroup,All workers,No,S2411,56941,1059
+State,Wisconsin,55,2022,Women,1,"Education, legal, community service, arts, and media occupations",10,Subgroup,All workers,No,S2411,45452,481
+State,Wisconsin,55,2022,Total,3,Community and social service occupations,11,Detail,All workers,Yes,S2411,49589,889
+State,Wisconsin,55,2022,Men,2,Community and social service occupations,11,Detail,All workers,No,S2411,51136,1346
+State,Wisconsin,55,2022,Women,1,Community and social service occupations,11,Detail,All workers,No,S2411,49081,843
+State,Wisconsin,55,2022,Total,3,Legal occupations,12,Detail,All workers,Yes,S2411,79124,4937
+State,Wisconsin,55,2022,Men,2,Legal occupations,12,Detail,All workers,No,S2411,122180,10202
+State,Wisconsin,55,2022,Women,1,Legal occupations,12,Detail,All workers,No,S2411,58922,2763
+State,Wisconsin,55,2022,Total,3,"Educational instruction, and library occupations",13,Detail,All workers,Yes,S2411,47423,591
+State,Wisconsin,55,2022,Men,2,"Educational instruction, and library occupations",13,Detail,All workers,No,S2411,57256,1048
+State,Wisconsin,55,2022,Women,1,"Educational instruction, and library occupations",13,Detail,All workers,No,S2411,43620,1000
+State,Wisconsin,55,2022,Total,3,"Arts, design, entertainment, sports, and media occupations",14,Detail,All workers,Yes,S2411,42681,1681
+State,Wisconsin,55,2022,Men,2,"Arts, design, entertainment, sports, and media occupations",14,Detail,All workers,No,S2411,49050,2991
+State,Wisconsin,55,2022,Women,1,"Arts, design, entertainment, sports, and media occupations",14,Detail,All workers,No,S2411,36624,2193
+State,Wisconsin,55,2022,Total,3,Healthcare practitioners and technical occupations,15,Subgroup,All workers,Yes,S2411,64915,792
+State,Wisconsin,55,2022,Men,2,Healthcare practitioners and technical occupations,15,Subgroup,All workers,No,S2411,90983,3715
+State,Wisconsin,55,2022,Women,1,Healthcare practitioners and technical occupations,15,Subgroup,All workers,No,S2411,60708,820
+State,Wisconsin,55,2022,Total,3,Health diagnosing and treating practitioners and other technical occupations,16,Detail,All workers,Yes,S2411,73922,775
+State,Wisconsin,55,2022,Men,2,Health diagnosing and treating practitioners and other technical occupations,16,Detail,All workers,No,S2411,117631,4835
+State,Wisconsin,55,2022,Women,1,Health diagnosing and treating practitioners and other technical occupations,16,Detail,All workers,No,S2411,69890,730
+State,Wisconsin,55,2022,Total,3,Health technologists and technicians,17,Detail,All workers,Yes,S2411,43584,956
+State,Wisconsin,55,2022,Men,2,Health technologists and technicians,17,Detail,All workers,No,S2411,50640,3558
+State,Wisconsin,55,2022,Women,1,Health technologists and technicians,17,Detail,All workers,No,S2411,42051,756
+State,Wisconsin,55,2022,Total,3,Service occupations,18,Major group,All workers,Yes,S2411,22716,262
+State,Wisconsin,55,2022,Men,2,Service occupations,18,Major group,All workers,No,S2411,28043,488
+State,Wisconsin,55,2022,Women,1,Service occupations,18,Major group,All workers,No,S2411,20221,341
+State,Wisconsin,55,2022,Total,3,Healthcare support occupations,19,Subgroup,All workers,Yes,S2411,27365,495
+State,Wisconsin,55,2022,Men,2,Healthcare support occupations,19,Subgroup,All workers,No,S2411,29679,1254
+State,Wisconsin,55,2022,Women,1,Healthcare support occupations,19,Subgroup,All workers,No,S2411,26946,532
+State,Wisconsin,55,2022,Total,3,Protective service occupations,20,Subgroup,All workers,Yes,S2411,57354,998
+State,Wisconsin,55,2022,Men,2,Protective service occupations,20,Subgroup,All workers,No,S2411,61846,1908
+State,Wisconsin,55,2022,Women,1,Protective service occupations,20,Subgroup,All workers,No,S2411,43447,4283
+State,Wisconsin,55,2022,Total,3,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,All workers,Yes,S2411,35246,2006
+State,Wisconsin,55,2022,Men,2,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,All workers,No,S2411,39881,3214
+State,Wisconsin,55,2022,Women,1,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,All workers,No,S2411,25257,4313
+State,Wisconsin,55,2022,Total,3,Law enforcement workers including supervisors,22,Detail,All workers,Yes,S2411,70732,1114
+State,Wisconsin,55,2022,Men,2,Law enforcement workers including supervisors,22,Detail,All workers,No,S2411,72610,1466
+State,Wisconsin,55,2022,Women,1,Law enforcement workers including supervisors,22,Detail,All workers,No,S2411,63730,5207
+State,Wisconsin,55,2022,Total,3,Food preparation and serving related occupations,23,Subgroup,All workers,Yes,S2411,13796,427
+State,Wisconsin,55,2022,Men,2,Food preparation and serving related occupations,23,Subgroup,All workers,No,S2411,15587,602
+State,Wisconsin,55,2022,Women,1,Food preparation and serving related occupations,23,Subgroup,All workers,No,S2411,12590,425
+State,Wisconsin,55,2022,Total,3,Building and grounds cleaning and maintenance occupations,24,Subgroup,All workers,Yes,S2411,25392,772
+State,Wisconsin,55,2022,Men,2,Building and grounds cleaning and maintenance occupations,24,Subgroup,All workers,No,S2411,31301,1263
+State,Wisconsin,55,2022,Women,1,Building and grounds cleaning and maintenance occupations,24,Subgroup,All workers,No,S2411,19446,1215
+State,Wisconsin,55,2022,Total,3,Personal care and service occupations,25,Subgroup,All workers,Yes,S2411,19803,938
+State,Wisconsin,55,2022,Men,2,Personal care and service occupations,25,Subgroup,All workers,No,S2411,22050,2761
+State,Wisconsin,55,2022,Women,1,Personal care and service occupations,25,Subgroup,All workers,No,S2411,19475,1027
+State,Wisconsin,55,2022,Total,3,Sales and office occupations,26,Major group,All workers,Yes,S2411,38768,318
+State,Wisconsin,55,2022,Men,2,Sales and office occupations,26,Major group,All workers,No,S2411,48779,986
+State,Wisconsin,55,2022,Women,1,Sales and office occupations,26,Major group,All workers,No,S2411,35317,275
+State,Wisconsin,55,2022,Total,3,Sales and related occupations,27,Subgroup,All workers,Yes,S2411,39335,824
+State,Wisconsin,55,2022,Men,2,Sales and related occupations,27,Subgroup,All workers,No,S2411,54796,1115
+State,Wisconsin,55,2022,Women,1,Sales and related occupations,27,Subgroup,All workers,No,S2411,27340,815
+State,Wisconsin,55,2022,Total,3,Office and administrative support occupations,28,Subgroup,All workers,Yes,S2411,38570,295
+State,Wisconsin,55,2022,Men,2,Office and administrative support occupations,28,Subgroup,All workers,No,S2411,42331,1011
+State,Wisconsin,55,2022,Women,1,Office and administrative support occupations,28,Subgroup,All workers,No,S2411,37771,284
+State,Wisconsin,55,2022,Total,3,"Natural resources, construction, and maintenance occupations",29,Major group,All workers,Yes,S2411,51076,495
+State,Wisconsin,55,2022,Men,2,"Natural resources, construction, and maintenance occupations",29,Major group,All workers,No,S2411,52218,534
+State,Wisconsin,55,2022,Women,1,"Natural resources, construction, and maintenance occupations",29,Major group,All workers,No,S2411,30397,1676
+State,Wisconsin,55,2022,Total,3,"Farming, fishing, and forestry occupations",30,Subgroup,All workers,Yes,S2411,30474,1395
+State,Wisconsin,55,2022,Men,2,"Farming, fishing, and forestry occupations",30,Subgroup,All workers,No,S2411,35244,806
+State,Wisconsin,55,2022,Women,1,"Farming, fishing, and forestry occupations",30,Subgroup,All workers,No,S2411,18562,2674
+State,Wisconsin,55,2022,Total,3,Construction and extraction occupations,31,Subgroup,All workers,Yes,S2411,52422,733
+State,Wisconsin,55,2022,Men,2,Construction and extraction occupations,31,Subgroup,All workers,No,S2411,52947,830
+State,Wisconsin,55,2022,Women,1,Construction and extraction occupations,31,Subgroup,All workers,No,S2411,38044,3946
+State,Wisconsin,55,2022,Total,3,"Installation, maintenance, and repair occupations",32,Subgroup,All workers,Yes,S2411,54794,672
+State,Wisconsin,55,2022,Men,2,"Installation, maintenance, and repair occupations",32,Subgroup,All workers,No,S2411,55166,581
+State,Wisconsin,55,2022,Women,1,"Installation, maintenance, and repair occupations",32,Subgroup,All workers,No,S2411,44418,3511
+State,Wisconsin,55,2022,Total,3,"Production, transportation, and material moving occupations",33,Major group,All workers,Yes,S2411,41122,232
+State,Wisconsin,55,2022,Men,2,"Production, transportation, and material moving occupations",33,Major group,All workers,No,S2411,45206,233
+State,Wisconsin,55,2022,Women,1,"Production, transportation, and material moving occupations",33,Major group,All workers,No,S2411,31691,506
+State,Wisconsin,55,2022,Total,3,Production occupations,34,Subgroup,All workers,Yes,S2411,44988,349
+State,Wisconsin,55,2022,Men,2,Production occupations,34,Subgroup,All workers,No,S2411,48918,429
+State,Wisconsin,55,2022,Women,1,Production occupations,34,Subgroup,All workers,No,S2411,34682,562
+State,Wisconsin,55,2022,Total,3,Transportation occupations,35,Subgroup,All workers,Yes,S2411,45707,704
+State,Wisconsin,55,2022,Men,2,Transportation occupations,35,Subgroup,All workers,No,S2411,48384,1203
+State,Wisconsin,55,2022,Women,1,Transportation occupations,35,Subgroup,All workers,No,S2411,23586,1701
+State,Wisconsin,55,2022,Total,3,Material moving occupations,36,Subgroup,All workers,Yes,S2411,30514,708
+State,Wisconsin,55,2022,Men,2,Material moving occupations,36,Subgroup,All workers,No,S2411,33108,667
+State,Wisconsin,55,2022,Women,1,Material moving occupations,36,Subgroup,All workers,No,S2411,25726,1159
+State,Wisconsin,55,2022,Total,3,All occupations,1,Total,"Full-time, year-round",Yes,S2412,56242,197
+State,Wisconsin,55,2022,Men,2,All occupations,1,Total,"Full-time, year-round",Yes,S2412,61322,300
+State,Wisconsin,55,2022,Women,1,All occupations,1,Total,"Full-time, year-round",Yes,S2412,49360,280
+State,Wisconsin,55,2022,Total,3,"Management, business, science, and arts occupations",2,Major group,"Full-time, year-round",Yes,S2412,72343,315
+State,Wisconsin,55,2022,Men,2,"Management, business, science, and arts occupations",2,Major group,"Full-time, year-round",No,S2412,83908,595
+State,Wisconsin,55,2022,Women,1,"Management, business, science, and arts occupations",2,Major group,"Full-time, year-round",No,S2412,63800,414
+State,Wisconsin,55,2022,Total,3,"Management, business, and financial occupations",3,Subgroup,"Full-time, year-round",Yes,S2412,77967,713
+State,Wisconsin,55,2022,Men,2,"Management, business, and financial occupations",3,Subgroup,"Full-time, year-round",No,S2412,89155,1047
+State,Wisconsin,55,2022,Women,1,"Management, business, and financial occupations",3,Subgroup,"Full-time, year-round",No,S2412,67947,574
+State,Wisconsin,55,2022,Total,3,Management occupations,4,Detail,"Full-time, year-round",Yes,S2412,81858,868
+State,Wisconsin,55,2022,Men,2,Management occupations,4,Detail,"Full-time, year-round",No,S2412,91969,1239
+State,Wisconsin,55,2022,Women,1,Management occupations,4,Detail,"Full-time, year-round",No,S2412,69857,892
+State,Wisconsin,55,2022,Total,3,Business and financial operations occupations,5,Detail,"Full-time, year-round",Yes,S2412,71853,806
+State,Wisconsin,55,2022,Men,2,Business and financial operations occupations,5,Detail,"Full-time, year-round",No,S2412,82949,1493
+State,Wisconsin,55,2022,Women,1,Business and financial operations occupations,5,Detail,"Full-time, year-round",No,S2412,65638,929
+State,Wisconsin,55,2022,Total,3,"Computer, engineering, and science occupations",6,Subgroup,"Full-time, year-round",Yes,S2412,82556,912
+State,Wisconsin,55,2022,Men,2,"Computer, engineering, and science occupations",6,Subgroup,"Full-time, year-round",No,S2412,85662,1109
+State,Wisconsin,55,2022,Women,1,"Computer, engineering, and science occupations",6,Subgroup,"Full-time, year-round",No,S2412,72681,1479
+State,Wisconsin,55,2022,Total,3,Computer and mathematical occupations,7,Detail,"Full-time, year-round",Yes,S2412,87417,1525
+State,Wisconsin,55,2022,Men,2,Computer and mathematical occupations,7,Detail,"Full-time, year-round",No,S2412,90372,1745
+State,Wisconsin,55,2022,Women,1,Computer and mathematical occupations,7,Detail,"Full-time, year-round",No,S2412,80942,1920
+State,Wisconsin,55,2022,Total,3,Architecture and engineering occupations,8,Detail,"Full-time, year-round",Yes,S2412,84083,1102
+State,Wisconsin,55,2022,Men,2,Architecture and engineering occupations,8,Detail,"Full-time, year-round",No,S2412,85662,1302
+State,Wisconsin,55,2022,Women,1,Architecture and engineering occupations,8,Detail,"Full-time, year-round",No,S2412,74782,3048
+State,Wisconsin,55,2022,Total,3,"Life, physical, and social science occupations",9,Detail,"Full-time, year-round",Yes,S2412,64921,1585
+State,Wisconsin,55,2022,Men,2,"Life, physical, and social science occupations",9,Detail,"Full-time, year-round",No,S2412,67545,2766
+State,Wisconsin,55,2022,Women,1,"Life, physical, and social science occupations",9,Detail,"Full-time, year-round",No,S2412,63030,2653
+State,Wisconsin,55,2022,Total,3,"Education, legal, community service, arts, and media occupations",10,Subgroup,"Full-time, year-round",Yes,S2412,57171,456
+State,Wisconsin,55,2022,Men,2,"Education, legal, community service, arts, and media occupations",10,Subgroup,"Full-time, year-round",No,S2412,66148,1380
+State,Wisconsin,55,2022,Women,1,"Education, legal, community service, arts, and media occupations",10,Subgroup,"Full-time, year-round",No,S2412,53935,626
+State,Wisconsin,55,2022,Total,3,Community and social service occupations,11,Detail,"Full-time, year-round",Yes,S2412,54449,862
+State,Wisconsin,55,2022,Men,2,Community and social service occupations,11,Detail,"Full-time, year-round",No,S2412,56788,1318
+State,Wisconsin,55,2022,Women,1,Community and social service occupations,11,Detail,"Full-time, year-round",No,S2412,53619,983
+State,Wisconsin,55,2022,Total,3,Legal occupations,12,Detail,"Full-time, year-round",Yes,S2412,89035,4934
+State,Wisconsin,55,2022,Men,2,Legal occupations,12,Detail,"Full-time, year-round",No,S2412,129311,7391
+State,Wisconsin,55,2022,Women,1,Legal occupations,12,Detail,"Full-time, year-round",No,S2412,62465,3483
+State,Wisconsin,55,2022,Total,3,"Educational instruction, and library occupations",13,Detail,"Full-time, year-round",Yes,S2412,56280,539
+State,Wisconsin,55,2022,Men,2,"Educational instruction, and library occupations",13,Detail,"Full-time, year-round",No,S2412,64473,1606
+State,Wisconsin,55,2022,Women,1,"Educational instruction, and library occupations",13,Detail,"Full-time, year-round",No,S2412,53309,786
+State,Wisconsin,55,2022,Total,3,"Arts, design, entertainment, sports, and media occupations",14,Detail,"Full-time, year-round",Yes,S2412,58019,2015
+State,Wisconsin,55,2022,Men,2,"Arts, design, entertainment, sports, and media occupations",14,Detail,"Full-time, year-round",No,S2412,64337,3430
+State,Wisconsin,55,2022,Women,1,"Arts, design, entertainment, sports, and media occupations",14,Detail,"Full-time, year-round",No,S2412,51953,1646
+State,Wisconsin,55,2022,Total,3,Healthcare practitioners and technical occupations,15,Subgroup,"Full-time, year-round",Yes,S2412,73248,758
+State,Wisconsin,55,2022,Men,2,Healthcare practitioners and technical occupations,15,Subgroup,"Full-time, year-round",No,S2412,103207,4232
+State,Wisconsin,55,2022,Women,1,Healthcare practitioners and technical occupations,15,Subgroup,"Full-time, year-round",No,S2412,69804,742
+State,Wisconsin,55,2022,Total,3,Health diagnosing and treating practitioners and other technical occupations,16,Detail,"Full-time, year-round",Yes,S2412,82864,887
+State,Wisconsin,55,2022,Men,2,Health diagnosing and treating practitioners and other technical occupations,16,Detail,"Full-time, year-round",No,S2412,135838,6722
+State,Wisconsin,55,2022,Women,1,Health diagnosing and treating practitioners and other technical occupations,16,Detail,"Full-time, year-round",No,S2412,77465,924
+State,Wisconsin,55,2022,Total,3,Health technologists and technicians,17,Detail,"Full-time, year-round",Yes,S2412,49643,1462
+State,Wisconsin,55,2022,Men,2,Health technologists and technicians,17,Detail,"Full-time, year-round",No,S2412,58361,2602
+State,Wisconsin,55,2022,Women,1,Health technologists and technicians,17,Detail,"Full-time, year-round",No,S2412,47456,967
+State,Wisconsin,55,2022,Total,3,Service occupations,18,Major group,"Full-time, year-round",Yes,S2412,36162,337
+State,Wisconsin,55,2022,Men,2,Service occupations,18,Major group,"Full-time, year-round",No,S2412,43961,1041
+State,Wisconsin,55,2022,Women,1,Service occupations,18,Major group,"Full-time, year-round",No,S2412,32392,339
+State,Wisconsin,55,2022,Total,3,Healthcare support occupations,19,Subgroup,"Full-time, year-round",Yes,S2412,34749,475
+State,Wisconsin,55,2022,Men,2,Healthcare support occupations,19,Subgroup,"Full-time, year-round",No,S2412,38627,1091
+State,Wisconsin,55,2022,Women,1,Healthcare support occupations,19,Subgroup,"Full-time, year-round",No,S2412,34285,494
+State,Wisconsin,55,2022,Total,3,Protective service occupations,20,Subgroup,"Full-time, year-round",Yes,S2412,67703,1239
+State,Wisconsin,55,2022,Men,2,Protective service occupations,20,Subgroup,"Full-time, year-round",No,S2412,70504,1384
+State,Wisconsin,55,2022,Women,1,Protective service occupations,20,Subgroup,"Full-time, year-round",No,S2412,56204,2618
+State,Wisconsin,55,2022,Total,3,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,"Full-time, year-round",Yes,S2412,52066,2059
+State,Wisconsin,55,2022,Men,2,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,"Full-time, year-round",No,S2412,54894,3293
+State,Wisconsin,55,2022,Women,1,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,"Full-time, year-round",No,S2412,45958,4281
+State,Wisconsin,55,2022,Total,3,Law enforcement workers including supervisors,22,Detail,"Full-time, year-round",Yes,S2412,72530,1180
+State,Wisconsin,55,2022,Men,2,Law enforcement workers including supervisors,22,Detail,"Full-time, year-round",No,S2412,74565,1415
+State,Wisconsin,55,2022,Women,1,Law enforcement workers including supervisors,22,Detail,"Full-time, year-round",No,S2412,66189,3302
+State,Wisconsin,55,2022,Total,3,Food preparation and serving related occupations,23,Subgroup,"Full-time, year-round",Yes,S2412,28652,393
+State,Wisconsin,55,2022,Men,2,Food preparation and serving related occupations,23,Subgroup,"Full-time, year-round",No,S2412,29630,599
+State,Wisconsin,55,2022,Women,1,Food preparation and serving related occupations,23,Subgroup,"Full-time, year-round",No,S2412,27614,693
+State,Wisconsin,55,2022,Total,3,Building and grounds cleaning and maintenance occupations,24,Subgroup,"Full-time, year-round",Yes,S2412,36954,594
+State,Wisconsin,55,2022,Men,2,Building and grounds cleaning and maintenance occupations,24,Subgroup,"Full-time, year-round",No,S2412,41368,913
+State,Wisconsin,55,2022,Women,1,Building and grounds cleaning and maintenance occupations,24,Subgroup,"Full-time, year-round",No,S2412,29666,736
+State,Wisconsin,55,2022,Total,3,Personal care and service occupations,25,Subgroup,"Full-time, year-round",Yes,S2412,33228,737
+State,Wisconsin,55,2022,Men,2,Personal care and service occupations,25,Subgroup,"Full-time, year-round",No,S2412,41320,2265
+State,Wisconsin,55,2022,Women,1,Personal care and service occupations,25,Subgroup,"Full-time, year-round",No,S2412,31575,1088
+State,Wisconsin,55,2022,Total,3,Sales and office occupations,26,Major group,"Full-time, year-round",Yes,S2412,48139,447
+State,Wisconsin,55,2022,Men,2,Sales and office occupations,26,Major group,"Full-time, year-round",No,S2412,59273,633
+State,Wisconsin,55,2022,Women,1,Sales and office occupations,26,Major group,"Full-time, year-round",No,S2412,44004,321
+State,Wisconsin,55,2022,Total,3,Sales and related occupations,27,Subgroup,"Full-time, year-round",Yes,S2412,57628,731
+State,Wisconsin,55,2022,Men,2,Sales and related occupations,27,Subgroup,"Full-time, year-round",No,S2412,66516,1719
+State,Wisconsin,55,2022,Women,1,Sales and related occupations,27,Subgroup,"Full-time, year-round",No,S2412,45665,688
+State,Wisconsin,55,2022,Total,3,Office and administrative support occupations,28,Subgroup,"Full-time, year-round",Yes,S2412,45157,253
+State,Wisconsin,55,2022,Men,2,Office and administrative support occupations,28,Subgroup,"Full-time, year-round",No,S2412,51430,790
+State,Wisconsin,55,2022,Women,1,Office and administrative support occupations,28,Subgroup,"Full-time, year-round",No,S2412,43632,301
+State,Wisconsin,55,2022,Total,3,"Natural resources, construction, and maintenance occupations",29,Major group,"Full-time, year-round",Yes,S2412,56249,399
+State,Wisconsin,55,2022,Men,2,"Natural resources, construction, and maintenance occupations",29,Major group,"Full-time, year-round",No,S2412,56876,419
+State,Wisconsin,55,2022,Women,1,"Natural resources, construction, and maintenance occupations",29,Major group,"Full-time, year-round",No,S2412,41002,2125
+State,Wisconsin,55,2022,Total,3,"Farming, fishing, and forestry occupations",30,Subgroup,"Full-time, year-round",Yes,S2412,39468,1349
+State,Wisconsin,55,2022,Men,2,"Farming, fishing, and forestry occupations",30,Subgroup,"Full-time, year-round",No,S2412,41199,793
+State,Wisconsin,55,2022,Women,1,"Farming, fishing, and forestry occupations",30,Subgroup,"Full-time, year-round",No,S2412,30372,3141
+State,Wisconsin,55,2022,Total,3,Construction and extraction occupations,31,Subgroup,"Full-time, year-round",Yes,S2412,57731,579
+State,Wisconsin,55,2022,Men,2,Construction and extraction occupations,31,Subgroup,"Full-time, year-round",No,S2412,57990,576
+State,Wisconsin,55,2022,Women,1,Construction and extraction occupations,31,Subgroup,"Full-time, year-round",No,S2412,45221,2643
+State,Wisconsin,55,2022,Total,3,"Installation, maintenance, and repair occupations",32,Subgroup,"Full-time, year-round",Yes,S2412,57859,589
+State,Wisconsin,55,2022,Men,2,"Installation, maintenance, and repair occupations",32,Subgroup,"Full-time, year-round",No,S2412,58170,606
+State,Wisconsin,55,2022,Women,1,"Installation, maintenance, and repair occupations",32,Subgroup,"Full-time, year-round",No,S2412,47409,3538
+State,Wisconsin,55,2022,Total,3,"Production, transportation, and material moving occupations",33,Major group,"Full-time, year-round",Yes,S2412,47347,245
+State,Wisconsin,55,2022,Men,2,"Production, transportation, and material moving occupations",33,Major group,"Full-time, year-round",No,S2412,50879,296
+State,Wisconsin,55,2022,Women,1,"Production, transportation, and material moving occupations",33,Major group,"Full-time, year-round",No,S2412,38282,450
+State,Wisconsin,55,2022,Total,3,Production occupations,34,Subgroup,"Full-time, year-round",Yes,S2412,48356,391
+State,Wisconsin,55,2022,Men,2,Production occupations,34,Subgroup,"Full-time, year-round",No,S2412,51906,348
+State,Wisconsin,55,2022,Women,1,Production occupations,34,Subgroup,"Full-time, year-round",No,S2412,39310,511
+State,Wisconsin,55,2022,Total,3,Transportation occupations,35,Subgroup,"Full-time, year-round",Yes,S2412,55882,877
+State,Wisconsin,55,2022,Men,2,Transportation occupations,35,Subgroup,"Full-time, year-round",No,S2412,57284,814
+State,Wisconsin,55,2022,Women,1,Transportation occupations,35,Subgroup,"Full-time, year-round",No,S2412,41242,1731
+State,Wisconsin,55,2022,Total,3,Material moving occupations,36,Subgroup,"Full-time, year-round",Yes,S2412,40445,444
+State,Wisconsin,55,2022,Men,2,Material moving occupations,36,Subgroup,"Full-time, year-round",No,S2412,42263,529
+State,Wisconsin,55,2022,Women,1,Material moving occupations,36,Subgroup,"Full-time, year-round",No,S2412,35048,727
+State,Wisconsin,55,2023,Total,3,All occupations,1,Total,All workers,Yes,S2411,47979,188
+State,Wisconsin,55,2023,Men,2,All occupations,1,Total,All workers,Yes,S2411,55653,297
+State,Wisconsin,55,2023,Women,1,All occupations,1,Total,All workers,Yes,S2411,40666,194
+State,Wisconsin,55,2023,Total,3,"Management, business, science, and arts occupations",2,Major group,All workers,Yes,S2411,66872,318
+State,Wisconsin,55,2023,Men,2,"Management, business, science, and arts occupations",2,Major group,All workers,No,S2411,80185,608
+State,Wisconsin,55,2023,Women,1,"Management, business, science, and arts occupations",2,Major group,All workers,No,S2411,58289,356
+State,Wisconsin,55,2023,Total,3,"Management, business, and financial occupations",3,Subgroup,All workers,Yes,S2411,74390,708
+State,Wisconsin,55,2023,Men,2,"Management, business, and financial occupations",3,Subgroup,All workers,No,S2411,86346,1129
+State,Wisconsin,55,2023,Women,1,"Management, business, and financial occupations",3,Subgroup,All workers,No,S2411,64477,837
+State,Wisconsin,55,2023,Total,3,Management occupations,4,Detail,All workers,Yes,S2411,78427,1205
+State,Wisconsin,55,2023,Men,2,Management occupations,4,Detail,All workers,No,S2411,89955,1451
+State,Wisconsin,55,2023,Women,1,Management occupations,4,Detail,All workers,No,S2411,66043,1071
+State,Wisconsin,55,2023,Total,3,Business and financial operations occupations,5,Detail,All workers,Yes,S2411,69373,1009
+State,Wisconsin,55,2023,Men,2,Business and financial operations occupations,5,Detail,All workers,No,S2411,79349,1758
+State,Wisconsin,55,2023,Women,1,Business and financial operations occupations,5,Detail,All workers,No,S2411,62710,1049
+State,Wisconsin,55,2023,Total,3,"Computer, engineering, and science occupations",6,Subgroup,All workers,Yes,S2411,80296,866
+State,Wisconsin,55,2023,Men,2,"Computer, engineering, and science occupations",6,Subgroup,All workers,No,S2411,84342,996
+State,Wisconsin,55,2023,Women,1,"Computer, engineering, and science occupations",6,Subgroup,All workers,No,S2411,68691,2306
+State,Wisconsin,55,2023,Total,3,Computer and mathematical occupations,7,Detail,All workers,Yes,S2411,86050,1386
+State,Wisconsin,55,2023,Men,2,Computer and mathematical occupations,7,Detail,All workers,No,S2411,88914,1546
+State,Wisconsin,55,2023,Women,1,Computer and mathematical occupations,7,Detail,All workers,No,S2411,77538,2255
+State,Wisconsin,55,2023,Total,3,Architecture and engineering occupations,8,Detail,All workers,Yes,S2411,82471,1053
+State,Wisconsin,55,2023,Men,2,Architecture and engineering occupations,8,Detail,All workers,No,S2411,84702,1311
+State,Wisconsin,55,2023,Women,1,Architecture and engineering occupations,8,Detail,All workers,No,S2411,68932,4511
+State,Wisconsin,55,2023,Total,3,"Life, physical, and social science occupations",9,Detail,All workers,Yes,S2411,61691,1166
+State,Wisconsin,55,2023,Men,2,"Life, physical, and social science occupations",9,Detail,All workers,No,S2411,65355,1896
+State,Wisconsin,55,2023,Women,1,"Life, physical, and social science occupations",9,Detail,All workers,No,S2411,59320,2020
+State,Wisconsin,55,2023,Total,3,"Education, legal, community service, arts, and media occupations",10,Subgroup,All workers,Yes,S2411,50424,459
+State,Wisconsin,55,2023,Men,2,"Education, legal, community service, arts, and media occupations",10,Subgroup,All workers,No,S2411,58551,1121
+State,Wisconsin,55,2023,Women,1,"Education, legal, community service, arts, and media occupations",10,Subgroup,All workers,No,S2411,47162,563
+State,Wisconsin,55,2023,Total,3,Community and social service occupations,11,Detail,All workers,Yes,S2411,51603,828
+State,Wisconsin,55,2023,Men,2,Community and social service occupations,11,Detail,All workers,No,S2411,53430,1473
+State,Wisconsin,55,2023,Women,1,Community and social service occupations,11,Detail,All workers,No,S2411,50867,991
+State,Wisconsin,55,2023,Total,3,Legal occupations,12,Detail,All workers,Yes,S2411,79922,5950
+State,Wisconsin,55,2023,Men,2,Legal occupations,12,Detail,All workers,No,S2411,127705,10678
+State,Wisconsin,55,2023,Women,1,Legal occupations,12,Detail,All workers,No,S2411,61651,2921
+State,Wisconsin,55,2023,Total,3,"Educational instruction, and library occupations",13,Detail,All workers,Yes,S2411,49083,721
+State,Wisconsin,55,2023,Men,2,"Educational instruction, and library occupations",13,Detail,All workers,No,S2411,58722,1268
+State,Wisconsin,55,2023,Women,1,"Educational instruction, and library occupations",13,Detail,All workers,No,S2411,45477,829
+State,Wisconsin,55,2023,Total,3,"Arts, design, entertainment, sports, and media occupations",14,Detail,All workers,Yes,S2411,45430,1322
+State,Wisconsin,55,2023,Men,2,"Arts, design, entertainment, sports, and media occupations",14,Detail,All workers,No,S2411,51151,1707
+State,Wisconsin,55,2023,Women,1,"Arts, design, entertainment, sports, and media occupations",14,Detail,All workers,No,S2411,40082,2768
+State,Wisconsin,55,2023,Total,3,Healthcare practitioners and technical occupations,15,Subgroup,All workers,Yes,S2411,67973,757
+State,Wisconsin,55,2023,Men,2,Healthcare practitioners and technical occupations,15,Subgroup,All workers,No,S2411,93349,4494
+State,Wisconsin,55,2023,Women,1,Healthcare practitioners and technical occupations,15,Subgroup,All workers,No,S2411,64040,733
+State,Wisconsin,55,2023,Total,3,Health diagnosing and treating practitioners and other technical occupations,16,Detail,All workers,Yes,S2411,77045,791
+State,Wisconsin,55,2023,Men,2,Health diagnosing and treating practitioners and other technical occupations,16,Detail,All workers,No,S2411,121356,6399
+State,Wisconsin,55,2023,Women,1,Health diagnosing and treating practitioners and other technical occupations,16,Detail,All workers,No,S2411,72860,822
+State,Wisconsin,55,2023,Total,3,Health technologists and technicians,17,Detail,All workers,Yes,S2411,45416,766
+State,Wisconsin,55,2023,Men,2,Health technologists and technicians,17,Detail,All workers,No,S2411,52270,2910
+State,Wisconsin,55,2023,Women,1,Health technologists and technicians,17,Detail,All workers,No,S2411,43822,1207
+State,Wisconsin,55,2023,Total,3,Service occupations,18,Major group,All workers,Yes,S2411,23742,286
+State,Wisconsin,55,2023,Men,2,Service occupations,18,Major group,All workers,No,S2411,29380,523
+State,Wisconsin,55,2023,Women,1,Service occupations,18,Major group,All workers,No,S2411,21362,299
+State,Wisconsin,55,2023,Total,3,Healthcare support occupations,19,Subgroup,All workers,Yes,S2411,28798,528
+State,Wisconsin,55,2023,Men,2,Healthcare support occupations,19,Subgroup,All workers,No,S2411,31617,1729
+State,Wisconsin,55,2023,Women,1,Healthcare support occupations,19,Subgroup,All workers,No,S2411,28506,527
+State,Wisconsin,55,2023,Total,3,Protective service occupations,20,Subgroup,All workers,Yes,S2411,61310,1030
+State,Wisconsin,55,2023,Men,2,Protective service occupations,20,Subgroup,All workers,No,S2411,65925,1999
+State,Wisconsin,55,2023,Women,1,Protective service occupations,20,Subgroup,All workers,No,S2411,48293,3954
+State,Wisconsin,55,2023,Total,3,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,All workers,Yes,S2411,39674,2474
+State,Wisconsin,55,2023,Men,2,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,All workers,No,S2411,44081,3671
+State,Wisconsin,55,2023,Women,1,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,All workers,No,S2411,29514,5946
+State,Wisconsin,55,2023,Total,3,Law enforcement workers including supervisors,22,Detail,All workers,Yes,S2411,73796,1227
+State,Wisconsin,55,2023,Men,2,Law enforcement workers including supervisors,22,Detail,All workers,No,S2411,75416,1120
+State,Wisconsin,55,2023,Women,1,Law enforcement workers including supervisors,22,Detail,All workers,No,S2411,68649,2706
+State,Wisconsin,55,2023,Total,3,Food preparation and serving related occupations,23,Subgroup,All workers,Yes,S2411,14467,447
+State,Wisconsin,55,2023,Men,2,Food preparation and serving related occupations,23,Subgroup,All workers,No,S2411,16564,861
+State,Wisconsin,55,2023,Women,1,Food preparation and serving related occupations,23,Subgroup,All workers,No,S2411,13255,472
+State,Wisconsin,55,2023,Total,3,Building and grounds cleaning and maintenance occupations,24,Subgroup,All workers,Yes,S2411,27130,700
+State,Wisconsin,55,2023,Men,2,Building and grounds cleaning and maintenance occupations,24,Subgroup,All workers,No,S2411,33165,1136
+State,Wisconsin,55,2023,Women,1,Building and grounds cleaning and maintenance occupations,24,Subgroup,All workers,No,S2411,20625,842
+State,Wisconsin,55,2023,Total,3,Personal care and service occupations,25,Subgroup,All workers,Yes,S2411,20048,797
+State,Wisconsin,55,2023,Men,2,Personal care and service occupations,25,Subgroup,All workers,No,S2411,20738,3363
+State,Wisconsin,55,2023,Women,1,Personal care and service occupations,25,Subgroup,All workers,No,S2411,19990,839
+State,Wisconsin,55,2023,Total,3,Sales and office occupations,26,Major group,All workers,Yes,S2411,40875,272
+State,Wisconsin,55,2023,Men,2,Sales and office occupations,26,Major group,All workers,No,S2411,51053,890
+State,Wisconsin,55,2023,Women,1,Sales and office occupations,26,Major group,All workers,No,S2411,37241,272
+State,Wisconsin,55,2023,Total,3,Sales and related occupations,27,Subgroup,All workers,Yes,S2411,41301,762
+State,Wisconsin,55,2023,Men,2,Sales and related occupations,27,Subgroup,All workers,No,S2411,56882,1288
+State,Wisconsin,55,2023,Women,1,Sales and related occupations,27,Subgroup,All workers,No,S2411,29226,787
+State,Wisconsin,55,2023,Total,3,Office and administrative support occupations,28,Subgroup,All workers,Yes,S2411,40724,260
+State,Wisconsin,55,2023,Men,2,Office and administrative support occupations,28,Subgroup,All workers,No,S2411,45014,1104
+State,Wisconsin,55,2023,Women,1,Office and administrative support occupations,28,Subgroup,All workers,No,S2411,40018,304
+State,Wisconsin,55,2023,Total,3,"Natural resources, construction, and maintenance occupations",29,Major group,All workers,Yes,S2411,53283,497
+State,Wisconsin,55,2023,Men,2,"Natural resources, construction, and maintenance occupations",29,Major group,All workers,No,S2411,54507,488
+State,Wisconsin,55,2023,Women,1,"Natural resources, construction, and maintenance occupations",29,Major group,All workers,No,S2411,31478,1379
+State,Wisconsin,55,2023,Total,3,"Farming, fishing, and forestry occupations",30,Subgroup,All workers,Yes,S2411,31554,1295
+State,Wisconsin,55,2023,Men,2,"Farming, fishing, and forestry occupations",30,Subgroup,All workers,No,S2411,36405,972
+State,Wisconsin,55,2023,Women,1,"Farming, fishing, and forestry occupations",30,Subgroup,All workers,No,S2411,20491,2094
+State,Wisconsin,55,2023,Total,3,Construction and extraction occupations,31,Subgroup,All workers,Yes,S2411,54584,660
+State,Wisconsin,55,2023,Men,2,Construction and extraction occupations,31,Subgroup,All workers,No,S2411,55175,786
+State,Wisconsin,55,2023,Women,1,Construction and extraction occupations,31,Subgroup,All workers,No,S2411,37799,4382
+State,Wisconsin,55,2023,Total,3,"Installation, maintenance, and repair occupations",32,Subgroup,All workers,Yes,S2411,56974,705
+State,Wisconsin,55,2023,Men,2,"Installation, maintenance, and repair occupations",32,Subgroup,All workers,No,S2411,57511,616
+State,Wisconsin,55,2023,Women,1,"Installation, maintenance, and repair occupations",32,Subgroup,All workers,No,S2411,45512,4167
+State,Wisconsin,55,2023,Total,3,"Production, transportation, and material moving occupations",33,Major group,All workers,Yes,S2411,42368,278
+State,Wisconsin,55,2023,Men,2,"Production, transportation, and material moving occupations",33,Major group,All workers,No,S2411,46694,321
+State,Wisconsin,55,2023,Women,1,"Production, transportation, and material moving occupations",33,Major group,All workers,No,S2411,33442,486
+State,Wisconsin,55,2023,Total,3,Production occupations,34,Subgroup,All workers,Yes,S2411,46495,357
+State,Wisconsin,55,2023,Men,2,Production occupations,34,Subgroup,All workers,No,S2411,50662,482
+State,Wisconsin,55,2023,Women,1,Production occupations,34,Subgroup,All workers,No,S2411,36697,538
+State,Wisconsin,55,2023,Total,3,Transportation occupations,35,Subgroup,All workers,Yes,S2411,47859,832
+State,Wisconsin,55,2023,Men,2,Transportation occupations,35,Subgroup,All workers,No,S2411,50634,857
+State,Wisconsin,55,2023,Women,1,Transportation occupations,35,Subgroup,All workers,No,S2411,26250,2255
+State,Wisconsin,55,2023,Total,3,Material moving occupations,36,Subgroup,All workers,Yes,S2411,31963,542
+State,Wisconsin,55,2023,Men,2,Material moving occupations,36,Subgroup,All workers,No,S2411,34774,713
+State,Wisconsin,55,2023,Women,1,Material moving occupations,36,Subgroup,All workers,No,S2411,26209,1120
+State,Wisconsin,55,2023,Total,3,All occupations,1,Total,"Full-time, year-round",Yes,S2412,58738,199
+State,Wisconsin,55,2023,Men,2,All occupations,1,Total,"Full-time, year-round",Yes,S2412,64132,313
+State,Wisconsin,55,2023,Women,1,All occupations,1,Total,"Full-time, year-round",Yes,S2412,51941,245
+State,Wisconsin,55,2023,Total,3,"Management, business, science, and arts occupations",2,Major group,"Full-time, year-round",Yes,S2412,75251,356
+State,Wisconsin,55,2023,Men,2,"Management, business, science, and arts occupations",2,Major group,"Full-time, year-round",No,S2412,86654,652
+State,Wisconsin,55,2023,Women,1,"Management, business, science, and arts occupations",2,Major group,"Full-time, year-round",No,S2412,66477,399
+State,Wisconsin,55,2023,Total,3,"Management, business, and financial occupations",3,Subgroup,"Full-time, year-round",Yes,S2412,81029,674
+State,Wisconsin,55,2023,Men,2,"Management, business, and financial occupations",3,Subgroup,"Full-time, year-round",No,S2412,92040,1062
+State,Wisconsin,55,2023,Women,1,"Management, business, and financial occupations",3,Subgroup,"Full-time, year-round",No,S2412,70729,546
+State,Wisconsin,55,2023,Total,3,Management occupations,4,Detail,"Full-time, year-round",Yes,S2412,84912,1047
+State,Wisconsin,55,2023,Men,2,Management occupations,4,Detail,"Full-time, year-round",No,S2412,95517,1210
+State,Wisconsin,55,2023,Women,1,Management occupations,4,Detail,"Full-time, year-round",No,S2412,72591,1161
+State,Wisconsin,55,2023,Total,3,Business and financial operations occupations,5,Detail,"Full-time, year-round",Yes,S2412,74282,906
+State,Wisconsin,55,2023,Men,2,Business and financial operations occupations,5,Detail,"Full-time, year-round",No,S2412,84640,1621
+State,Wisconsin,55,2023,Women,1,Business and financial operations occupations,5,Detail,"Full-time, year-round",No,S2412,67768,1041
+State,Wisconsin,55,2023,Total,3,"Computer, engineering, and science occupations",6,Subgroup,"Full-time, year-round",Yes,S2412,85236,908
+State,Wisconsin,55,2023,Men,2,"Computer, engineering, and science occupations",6,Subgroup,"Full-time, year-round",No,S2412,88911,958
+State,Wisconsin,55,2023,Women,1,"Computer, engineering, and science occupations",6,Subgroup,"Full-time, year-round",No,S2412,75039,1463
+State,Wisconsin,55,2023,Total,3,Computer and mathematical occupations,7,Detail,"Full-time, year-round",Yes,S2412,90773,1303
+State,Wisconsin,55,2023,Men,2,Computer and mathematical occupations,7,Detail,"Full-time, year-round",No,S2412,93612,2066
+State,Wisconsin,55,2023,Women,1,Computer and mathematical occupations,7,Detail,"Full-time, year-round",No,S2412,83594,2031
+State,Wisconsin,55,2023,Total,3,Architecture and engineering occupations,8,Detail,"Full-time, year-round",Yes,S2412,86701,1365
+State,Wisconsin,55,2023,Men,2,Architecture and engineering occupations,8,Detail,"Full-time, year-round",No,S2412,88674,1364
+State,Wisconsin,55,2023,Women,1,Architecture and engineering occupations,8,Detail,"Full-time, year-round",No,S2412,76030,2139
+State,Wisconsin,55,2023,Total,3,"Life, physical, and social science occupations",9,Detail,"Full-time, year-round",Yes,S2412,67033,1199
+State,Wisconsin,55,2023,Men,2,"Life, physical, and social science occupations",9,Detail,"Full-time, year-round",No,S2412,69402,2489
+State,Wisconsin,55,2023,Women,1,"Life, physical, and social science occupations",9,Detail,"Full-time, year-round",No,S2412,65063,2636
+State,Wisconsin,55,2023,Total,3,"Education, legal, community service, arts, and media occupations",10,Subgroup,"Full-time, year-round",Yes,S2412,59217,484
+State,Wisconsin,55,2023,Men,2,"Education, legal, community service, arts, and media occupations",10,Subgroup,"Full-time, year-round",No,S2412,67795,1354
+State,Wisconsin,55,2023,Women,1,"Education, legal, community service, arts, and media occupations",10,Subgroup,"Full-time, year-round",No,S2412,55897,573
+State,Wisconsin,55,2023,Total,3,Community and social service occupations,11,Detail,"Full-time, year-round",Yes,S2412,56149,741
+State,Wisconsin,55,2023,Men,2,Community and social service occupations,11,Detail,"Full-time, year-round",No,S2412,58064,1777
+State,Wisconsin,55,2023,Women,1,Community and social service occupations,11,Detail,"Full-time, year-round",No,S2412,55484,869
+State,Wisconsin,55,2023,Total,3,Legal occupations,12,Detail,"Full-time, year-round",Yes,S2412,89872,8331
+State,Wisconsin,55,2023,Men,2,Legal occupations,12,Detail,"Full-time, year-round",No,S2412,135904,10035
+State,Wisconsin,55,2023,Women,1,Legal occupations,12,Detail,"Full-time, year-round",No,S2412,66357,2336
+State,Wisconsin,55,2023,Total,3,"Educational instruction, and library occupations",13,Detail,"Full-time, year-round",Yes,S2412,58033,640
+State,Wisconsin,55,2023,Men,2,"Educational instruction, and library occupations",13,Detail,"Full-time, year-round",No,S2412,65535,1530
+State,Wisconsin,55,2023,Women,1,"Educational instruction, and library occupations",13,Detail,"Full-time, year-round",No,S2412,54981,725
+State,Wisconsin,55,2023,Total,3,"Arts, design, entertainment, sports, and media occupations",14,Detail,"Full-time, year-round",Yes,S2412,61144,2187
+State,Wisconsin,55,2023,Men,2,"Arts, design, entertainment, sports, and media occupations",14,Detail,"Full-time, year-round",No,S2412,67987,4252
+State,Wisconsin,55,2023,Women,1,"Arts, design, entertainment, sports, and media occupations",14,Detail,"Full-time, year-round",No,S2412,54927,2212
+State,Wisconsin,55,2023,Total,3,Healthcare practitioners and technical occupations,15,Subgroup,"Full-time, year-round",Yes,S2412,76679,758
+State,Wisconsin,55,2023,Men,2,Healthcare practitioners and technical occupations,15,Subgroup,"Full-time, year-round",No,S2412,106606,5882
+State,Wisconsin,55,2023,Women,1,Healthcare practitioners and technical occupations,15,Subgroup,"Full-time, year-round",No,S2412,72900,909
+State,Wisconsin,55,2023,Total,3,Health diagnosing and treating practitioners and other technical occupations,16,Detail,"Full-time, year-round",Yes,S2412,86052,1057
+State,Wisconsin,55,2023,Men,2,Health diagnosing and treating practitioners and other technical occupations,16,Detail,"Full-time, year-round",No,S2412,139718,8521
+State,Wisconsin,55,2023,Women,1,Health diagnosing and treating practitioners and other technical occupations,16,Detail,"Full-time, year-round",No,S2412,80910,800
+State,Wisconsin,55,2023,Total,3,Health technologists and technicians,17,Detail,"Full-time, year-round",Yes,S2412,51806,1362
+State,Wisconsin,55,2023,Men,2,Health technologists and technicians,17,Detail,"Full-time, year-round",No,S2412,60519,2940
+State,Wisconsin,55,2023,Women,1,Health technologists and technicians,17,Detail,"Full-time, year-round",No,S2412,49962,1353
+State,Wisconsin,55,2023,Total,3,Service occupations,18,Major group,"Full-time, year-round",Yes,S2412,38691,526
+State,Wisconsin,55,2023,Men,2,Service occupations,18,Major group,"Full-time, year-round",No,S2412,46839,853
+State,Wisconsin,55,2023,Women,1,Service occupations,18,Major group,"Full-time, year-round",No,S2412,34818,409
+State,Wisconsin,55,2023,Total,3,Healthcare support occupations,19,Subgroup,"Full-time, year-round",Yes,S2412,37101,498
+State,Wisconsin,55,2023,Men,2,Healthcare support occupations,19,Subgroup,"Full-time, year-round",No,S2412,40831,1047
+State,Wisconsin,55,2023,Women,1,Healthcare support occupations,19,Subgroup,"Full-time, year-round",No,S2412,36650,506
+State,Wisconsin,55,2023,Total,3,Protective service occupations,20,Subgroup,"Full-time, year-round",Yes,S2412,71596,1125
+State,Wisconsin,55,2023,Men,2,Protective service occupations,20,Subgroup,"Full-time, year-round",No,S2412,74658,1612
+State,Wisconsin,55,2023,Women,1,Protective service occupations,20,Subgroup,"Full-time, year-round",No,S2412,60616,2152
+State,Wisconsin,55,2023,Total,3,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,"Full-time, year-round",Yes,S2412,56077,3002
+State,Wisconsin,55,2023,Men,2,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,"Full-time, year-round",No,S2412,60565,3181
+State,Wisconsin,55,2023,Women,1,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,"Full-time, year-round",No,S2412,46858,3723
+State,Wisconsin,55,2023,Total,3,Law enforcement workers including supervisors,22,Detail,"Full-time, year-round",Yes,S2412,75846,1001
+State,Wisconsin,55,2023,Men,2,Law enforcement workers including supervisors,22,Detail,"Full-time, year-round",No,S2412,77203,1192
+State,Wisconsin,55,2023,Women,1,Law enforcement workers including supervisors,22,Detail,"Full-time, year-round",No,S2412,70123,2747
+State,Wisconsin,55,2023,Total,3,Food preparation and serving related occupations,23,Subgroup,"Full-time, year-round",Yes,S2412,30205,581
+State,Wisconsin,55,2023,Men,2,Food preparation and serving related occupations,23,Subgroup,"Full-time, year-round",No,S2412,31607,828
+State,Wisconsin,55,2023,Women,1,Food preparation and serving related occupations,23,Subgroup,"Full-time, year-round",No,S2412,29035,745
+State,Wisconsin,55,2023,Total,3,Building and grounds cleaning and maintenance occupations,24,Subgroup,"Full-time, year-round",Yes,S2412,39569,886
+State,Wisconsin,55,2023,Men,2,Building and grounds cleaning and maintenance occupations,24,Subgroup,"Full-time, year-round",No,S2412,43636,1386
+State,Wisconsin,55,2023,Women,1,Building and grounds cleaning and maintenance occupations,24,Subgroup,"Full-time, year-round",No,S2412,32213,780
+State,Wisconsin,55,2023,Total,3,Personal care and service occupations,25,Subgroup,"Full-time, year-round",Yes,S2412,35046,1180
+State,Wisconsin,55,2023,Men,2,Personal care and service occupations,25,Subgroup,"Full-time, year-round",No,S2412,40826,1900
+State,Wisconsin,55,2023,Women,1,Personal care and service occupations,25,Subgroup,"Full-time, year-round",No,S2412,33145,1457
+State,Wisconsin,55,2023,Total,3,Sales and office occupations,26,Major group,"Full-time, year-round",Yes,S2412,50370,393
+State,Wisconsin,55,2023,Men,2,Sales and office occupations,26,Major group,"Full-time, year-round",No,S2412,61789,815
+State,Wisconsin,55,2023,Women,1,Sales and office occupations,26,Major group,"Full-time, year-round",No,S2412,46067,301
+State,Wisconsin,55,2023,Total,3,Sales and related occupations,27,Subgroup,"Full-time, year-round",Yes,S2412,59611,854
+State,Wisconsin,55,2023,Men,2,Sales and related occupations,27,Subgroup,"Full-time, year-round",No,S2412,69658,1703
+State,Wisconsin,55,2023,Women,1,Sales and related occupations,27,Subgroup,"Full-time, year-round",No,S2412,47256,967
+State,Wisconsin,55,2023,Total,3,Office and administrative support occupations,28,Subgroup,"Full-time, year-round",Yes,S2412,47096,303
+State,Wisconsin,55,2023,Men,2,Office and administrative support occupations,28,Subgroup,"Full-time, year-round",No,S2412,53223,983
+State,Wisconsin,55,2023,Women,1,Office and administrative support occupations,28,Subgroup,"Full-time, year-round",No,S2412,45800,286
+State,Wisconsin,55,2023,Total,3,"Natural resources, construction, and maintenance occupations",29,Major group,"Full-time, year-round",Yes,S2412,58534,441
+State,Wisconsin,55,2023,Men,2,"Natural resources, construction, and maintenance occupations",29,Major group,"Full-time, year-round",No,S2412,59254,438
+State,Wisconsin,55,2023,Women,1,"Natural resources, construction, and maintenance occupations",29,Major group,"Full-time, year-round",No,S2412,41718,1170
+State,Wisconsin,55,2023,Total,3,"Farming, fishing, and forestry occupations",30,Subgroup,"Full-time, year-round",Yes,S2412,41102,870
+State,Wisconsin,55,2023,Men,2,"Farming, fishing, and forestry occupations",30,Subgroup,"Full-time, year-round",No,S2412,43354,1166
+State,Wisconsin,55,2023,Women,1,"Farming, fishing, and forestry occupations",30,Subgroup,"Full-time, year-round",No,S2412,31618,2017
+State,Wisconsin,55,2023,Total,3,Construction and extraction occupations,31,Subgroup,"Full-time, year-round",Yes,S2412,59927,642
+State,Wisconsin,55,2023,Men,2,Construction and extraction occupations,31,Subgroup,"Full-time, year-round",No,S2412,60263,625
+State,Wisconsin,55,2023,Women,1,Construction and extraction occupations,31,Subgroup,"Full-time, year-round",No,S2412,46516,2663
+State,Wisconsin,55,2023,Total,3,"Installation, maintenance, and repair occupations",32,Subgroup,"Full-time, year-round",Yes,S2412,60188,606
+State,Wisconsin,55,2023,Men,2,"Installation, maintenance, and repair occupations",32,Subgroup,"Full-time, year-round",No,S2412,60609,647
+State,Wisconsin,55,2023,Women,1,"Installation, maintenance, and repair occupations",32,Subgroup,"Full-time, year-round",No,S2412,49954,5059
+State,Wisconsin,55,2023,Total,3,"Production, transportation, and material moving occupations",33,Major group,"Full-time, year-round",Yes,S2412,49347,300
+State,Wisconsin,55,2023,Men,2,"Production, transportation, and material moving occupations",33,Major group,"Full-time, year-round",No,S2412,52521,341
+State,Wisconsin,55,2023,Women,1,"Production, transportation, and material moving occupations",33,Major group,"Full-time, year-round",No,S2412,40472,355
+State,Wisconsin,55,2023,Total,3,Production occupations,34,Subgroup,"Full-time, year-round",Yes,S2412,50216,453
+State,Wisconsin,55,2023,Men,2,Production occupations,34,Subgroup,"Full-time, year-round",No,S2412,53592,426
+State,Wisconsin,55,2023,Women,1,Production occupations,34,Subgroup,"Full-time, year-round",No,S2412,41301,417
+State,Wisconsin,55,2023,Total,3,Transportation occupations,35,Subgroup,"Full-time, year-round",Yes,S2412,58020,843
+State,Wisconsin,55,2023,Men,2,Transportation occupations,35,Subgroup,"Full-time, year-round",No,S2412,59417,815
+State,Wisconsin,55,2023,Women,1,Transportation occupations,35,Subgroup,"Full-time, year-round",No,S2412,42879,2177
+State,Wisconsin,55,2023,Total,3,Material moving occupations,36,Subgroup,"Full-time, year-round",Yes,S2412,41659,344
+State,Wisconsin,55,2023,Men,2,Material moving occupations,36,Subgroup,"Full-time, year-round",No,S2412,43709,743
+State,Wisconsin,55,2023,Women,1,Material moving occupations,36,Subgroup,"Full-time, year-round",No,S2412,36686,562
+State,Wisconsin,55,2024,Total,3,All occupations,1,Total,All workers,Yes,S2411,49690,180
+State,Wisconsin,55,2024,Men,2,All occupations,1,Total,All workers,Yes,S2411,57488,267
+State,Wisconsin,55,2024,Women,1,All occupations,1,Total,All workers,Yes,S2411,42054,231
+State,Wisconsin,55,2024,Total,3,"Management, business, science, and arts occupations",2,Major group,All workers,Yes,S2411,68450,431
+State,Wisconsin,55,2024,Men,2,"Management, business, science, and arts occupations",2,Major group,All workers,No,S2411,81914,629
+State,Wisconsin,55,2024,Women,1,"Management, business, science, and arts occupations",2,Major group,All workers,No,S2411,60033,368
+State,Wisconsin,55,2024,Total,3,"Management, business, and financial occupations",3,Subgroup,All workers,Yes,S2411,76337,698
+State,Wisconsin,55,2024,Men,2,"Management, business, and financial occupations",3,Subgroup,All workers,No,S2411,87932,1302
+State,Wisconsin,55,2024,Women,1,"Management, business, and financial occupations",3,Subgroup,All workers,No,S2411,66550,665
+State,Wisconsin,55,2024,Total,3,Management occupations,4,Detail,All workers,Yes,S2411,80627,934
+State,Wisconsin,55,2024,Men,2,Management occupations,4,Detail,All workers,No,S2411,91665,1208
+State,Wisconsin,55,2024,Women,1,Management occupations,4,Detail,All workers,No,S2411,68533,1185
+State,Wisconsin,55,2024,Total,3,Business and financial operations occupations,5,Detail,All workers,Yes,S2411,71047,845
+State,Wisconsin,55,2024,Men,2,Business and financial operations occupations,5,Detail,All workers,No,S2411,80861,1614
+State,Wisconsin,55,2024,Women,1,Business and financial operations occupations,5,Detail,All workers,No,S2411,64525,1196
+State,Wisconsin,55,2024,Total,3,"Computer, engineering, and science occupations",6,Subgroup,All workers,Yes,S2411,82465,651
+State,Wisconsin,55,2024,Men,2,"Computer, engineering, and science occupations",6,Subgroup,All workers,No,S2411,86914,912
+State,Wisconsin,55,2024,Women,1,"Computer, engineering, and science occupations",6,Subgroup,All workers,No,S2411,69739,1702
+State,Wisconsin,55,2024,Total,3,Computer and mathematical occupations,7,Detail,All workers,Yes,S2411,88747,1124
+State,Wisconsin,55,2024,Men,2,Computer and mathematical occupations,7,Detail,All workers,No,S2411,92218,1388
+State,Wisconsin,55,2024,Women,1,Computer and mathematical occupations,7,Detail,All workers,No,S2411,78759,2564
+State,Wisconsin,55,2024,Total,3,Architecture and engineering occupations,8,Detail,All workers,Yes,S2411,84478,949
+State,Wisconsin,55,2024,Men,2,Architecture and engineering occupations,8,Detail,All workers,No,S2411,86994,1226
+State,Wisconsin,55,2024,Women,1,Architecture and engineering occupations,8,Detail,All workers,No,S2411,69826,4267
+State,Wisconsin,55,2024,Total,3,"Life, physical, and social science occupations",9,Detail,All workers,Yes,S2411,63046,1366
+State,Wisconsin,55,2024,Men,2,"Life, physical, and social science occupations",9,Detail,All workers,No,S2411,66514,1511
+State,Wisconsin,55,2024,Women,1,"Life, physical, and social science occupations",9,Detail,All workers,No,S2411,60558,1298
+State,Wisconsin,55,2024,Total,3,"Education, legal, community service, arts, and media occupations",10,Subgroup,All workers,Yes,S2411,51213,390
+State,Wisconsin,55,2024,Men,2,"Education, legal, community service, arts, and media occupations",10,Subgroup,All workers,No,S2411,59508,1435
+State,Wisconsin,55,2024,Women,1,"Education, legal, community service, arts, and media occupations",10,Subgroup,All workers,No,S2411,48261,534
+State,Wisconsin,55,2024,Total,3,Community and social service occupations,11,Detail,All workers,Yes,S2411,52272,727
+State,Wisconsin,55,2024,Men,2,Community and social service occupations,11,Detail,All workers,No,S2411,54048,1258
+State,Wisconsin,55,2024,Women,1,Community and social service occupations,11,Detail,All workers,No,S2411,51693,855
+State,Wisconsin,55,2024,Total,3,Legal occupations,12,Detail,All workers,Yes,S2411,83471,5797
+State,Wisconsin,55,2024,Men,2,Legal occupations,12,Detail,All workers,No,S2411,132955,8815
+State,Wisconsin,55,2024,Women,1,Legal occupations,12,Detail,All workers,No,S2411,64474,3930
+State,Wisconsin,55,2024,Total,3,"Educational instruction, and library occupations",13,Detail,All workers,Yes,S2411,49726,613
+State,Wisconsin,55,2024,Men,2,"Educational instruction, and library occupations",13,Detail,All workers,No,S2411,58880,1409
+State,Wisconsin,55,2024,Women,1,"Educational instruction, and library occupations",13,Detail,All workers,No,S2411,46493,742
+State,Wisconsin,55,2024,Total,3,"Arts, design, entertainment, sports, and media occupations",14,Detail,All workers,Yes,S2411,46714,1405
+State,Wisconsin,55,2024,Men,2,"Arts, design, entertainment, sports, and media occupations",14,Detail,All workers,No,S2411,52767,2070
+State,Wisconsin,55,2024,Women,1,"Arts, design, entertainment, sports, and media occupations",14,Detail,All workers,No,S2411,41084,2300
+State,Wisconsin,55,2024,Total,3,Healthcare practitioners and technical occupations,15,Subgroup,All workers,Yes,S2411,69699,1018
+State,Wisconsin,55,2024,Men,2,Healthcare practitioners and technical occupations,15,Subgroup,All workers,No,S2411,94057,3359
+State,Wisconsin,55,2024,Women,1,Healthcare practitioners and technical occupations,15,Subgroup,All workers,No,S2411,65648,817
+State,Wisconsin,55,2024,Total,3,Health diagnosing and treating practitioners and other technical occupations,16,Detail,All workers,Yes,S2411,78860,796
+State,Wisconsin,55,2024,Men,2,Health diagnosing and treating practitioners and other technical occupations,16,Detail,All workers,No,S2411,122963,7373
+State,Wisconsin,55,2024,Women,1,Health diagnosing and treating practitioners and other technical occupations,16,Detail,All workers,No,S2411,74679,848
+State,Wisconsin,55,2024,Total,3,Health technologists and technicians,17,Detail,All workers,Yes,S2411,46856,997
+State,Wisconsin,55,2024,Men,2,Health technologists and technicians,17,Detail,All workers,No,S2411,54893,2959
+State,Wisconsin,55,2024,Women,1,Health technologists and technicians,17,Detail,All workers,No,S2411,45177,1050
+State,Wisconsin,55,2024,Total,3,Service occupations,18,Major group,All workers,Yes,S2411,24666,357
+State,Wisconsin,55,2024,Men,2,Service occupations,18,Major group,All workers,No,S2411,30970,590
+State,Wisconsin,55,2024,Women,1,Service occupations,18,Major group,All workers,No,S2411,22139,353
+State,Wisconsin,55,2024,Total,3,Healthcare support occupations,19,Subgroup,All workers,Yes,S2411,30112,414
+State,Wisconsin,55,2024,Men,2,Healthcare support occupations,19,Subgroup,All workers,No,S2411,32060,1821
+State,Wisconsin,55,2024,Women,1,Healthcare support occupations,19,Subgroup,All workers,No,S2411,29809,559
+State,Wisconsin,55,2024,Total,3,Protective service occupations,20,Subgroup,All workers,Yes,S2411,63575,1783
+State,Wisconsin,55,2024,Men,2,Protective service occupations,20,Subgroup,All workers,No,S2411,68626,2742
+State,Wisconsin,55,2024,Women,1,Protective service occupations,20,Subgroup,All workers,No,S2411,49589,2512
+State,Wisconsin,55,2024,Total,3,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,All workers,Yes,S2411,41197,2683
+State,Wisconsin,55,2024,Men,2,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,All workers,No,S2411,46210,3395
+State,Wisconsin,55,2024,Women,1,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,All workers,No,S2411,28804,5985
+State,Wisconsin,55,2024,Total,3,Law enforcement workers including supervisors,22,Detail,All workers,Yes,S2411,76774,1480
+State,Wisconsin,55,2024,Men,2,Law enforcement workers including supervisors,22,Detail,All workers,No,S2411,78475,1263
+State,Wisconsin,55,2024,Women,1,Law enforcement workers including supervisors,22,Detail,All workers,No,S2411,71106,2370
+State,Wisconsin,55,2024,Total,3,Food preparation and serving related occupations,23,Subgroup,All workers,Yes,S2411,14992,403
+State,Wisconsin,55,2024,Men,2,Food preparation and serving related occupations,23,Subgroup,All workers,No,S2411,17024,826
+State,Wisconsin,55,2024,Women,1,Food preparation and serving related occupations,23,Subgroup,All workers,No,S2411,13832,467
+State,Wisconsin,55,2024,Total,3,Building and grounds cleaning and maintenance occupations,24,Subgroup,All workers,Yes,S2411,28702,1117
+State,Wisconsin,55,2024,Men,2,Building and grounds cleaning and maintenance occupations,24,Subgroup,All workers,No,S2411,35068,1130
+State,Wisconsin,55,2024,Women,1,Building and grounds cleaning and maintenance occupations,24,Subgroup,All workers,No,S2411,21866,1044
+State,Wisconsin,55,2024,Total,3,Personal care and service occupations,25,Subgroup,All workers,Yes,S2411,20903,850
+State,Wisconsin,55,2024,Men,2,Personal care and service occupations,25,Subgroup,All workers,No,S2411,21185,2712
+State,Wisconsin,55,2024,Women,1,Personal care and service occupations,25,Subgroup,All workers,No,S2411,20856,821
+State,Wisconsin,55,2024,Total,3,Sales and office occupations,26,Major group,All workers,Yes,S2411,41894,300
+State,Wisconsin,55,2024,Men,2,Sales and office occupations,26,Major group,All workers,No,S2411,52086,686
+State,Wisconsin,55,2024,Women,1,Sales and office occupations,26,Major group,All workers,No,S2411,38248,369
+State,Wisconsin,55,2024,Total,3,Sales and related occupations,27,Subgroup,All workers,Yes,S2411,42306,867
+State,Wisconsin,55,2024,Men,2,Sales and related occupations,27,Subgroup,All workers,No,S2411,58625,1297
+State,Wisconsin,55,2024,Women,1,Sales and related occupations,27,Subgroup,All workers,No,S2411,30471,726
+State,Wisconsin,55,2024,Total,3,Office and administrative support occupations,28,Subgroup,All workers,Yes,S2411,41731,280
+State,Wisconsin,55,2024,Men,2,Office and administrative support occupations,28,Subgroup,All workers,No,S2411,46192,807
+State,Wisconsin,55,2024,Women,1,Office and administrative support occupations,28,Subgroup,All workers,No,S2411,40855,278
+State,Wisconsin,55,2024,Total,3,"Natural resources, construction, and maintenance occupations",29,Major group,All workers,Yes,S2411,54799,561
+State,Wisconsin,55,2024,Men,2,"Natural resources, construction, and maintenance occupations",29,Major group,All workers,No,S2411,56075,554
+State,Wisconsin,55,2024,Women,1,"Natural resources, construction, and maintenance occupations",29,Major group,All workers,No,S2411,32145,1414
+State,Wisconsin,55,2024,Total,3,"Farming, fishing, and forestry occupations",30,Subgroup,All workers,Yes,S2411,33249,1652
+State,Wisconsin,55,2024,Men,2,"Farming, fishing, and forestry occupations",30,Subgroup,All workers,No,S2411,37577,1330
+State,Wisconsin,55,2024,Women,1,"Farming, fishing, and forestry occupations",30,Subgroup,All workers,No,S2411,21332,2174
+State,Wisconsin,55,2024,Total,3,Construction and extraction occupations,31,Subgroup,All workers,Yes,S2411,56866,823
+State,Wisconsin,55,2024,Men,2,Construction and extraction occupations,31,Subgroup,All workers,No,S2411,57437,856
+State,Wisconsin,55,2024,Women,1,Construction and extraction occupations,31,Subgroup,All workers,No,S2411,37491,5118
+State,Wisconsin,55,2024,Total,3,"Installation, maintenance, and repair occupations",32,Subgroup,All workers,Yes,S2411,57916,756
+State,Wisconsin,55,2024,Men,2,"Installation, maintenance, and repair occupations",32,Subgroup,All workers,No,S2411,58384,773
+State,Wisconsin,55,2024,Women,1,"Installation, maintenance, and repair occupations",32,Subgroup,All workers,No,S2411,47942,3347
+State,Wisconsin,55,2024,Total,3,"Production, transportation, and material moving occupations",33,Major group,All workers,Yes,S2411,43911,349
+State,Wisconsin,55,2024,Men,2,"Production, transportation, and material moving occupations",33,Major group,All workers,No,S2411,48090,398
+State,Wisconsin,55,2024,Women,1,"Production, transportation, and material moving occupations",33,Major group,All workers,No,S2411,34969,459
+State,Wisconsin,55,2024,Total,3,Production occupations,34,Subgroup,All workers,Yes,S2411,47681,495
+State,Wisconsin,55,2024,Men,2,Production occupations,34,Subgroup,All workers,No,S2411,51848,417
+State,Wisconsin,55,2024,Women,1,Production occupations,34,Subgroup,All workers,No,S2411,38238,768
+State,Wisconsin,55,2024,Total,3,Transportation occupations,35,Subgroup,All workers,Yes,S2411,49457,942
+State,Wisconsin,55,2024,Men,2,Transportation occupations,35,Subgroup,All workers,No,S2411,52347,958
+State,Wisconsin,55,2024,Women,1,Transportation occupations,35,Subgroup,All workers,No,S2411,27750,2790
+State,Wisconsin,55,2024,Total,3,Material moving occupations,36,Subgroup,All workers,Yes,S2411,33210,827
+State,Wisconsin,55,2024,Men,2,Material moving occupations,36,Subgroup,All workers,No,S2411,35799,739
+State,Wisconsin,55,2024,Women,1,Material moving occupations,36,Subgroup,All workers,No,S2411,27458,1103
+State,Wisconsin,55,2024,Total,3,All occupations,1,Total,"Full-time, year-round",Yes,S2412,60659,164
+State,Wisconsin,55,2024,Men,2,All occupations,1,Total,"Full-time, year-round",Yes,S2412,66008,281
+State,Wisconsin,55,2024,Women,1,All occupations,1,Total,"Full-time, year-round",Yes,S2412,53552,303
+State,Wisconsin,55,2024,Total,3,"Management, business, science, and arts occupations",2,Major group,"Full-time, year-round",Yes,S2412,76829,402
+State,Wisconsin,55,2024,Men,2,"Management, business, science, and arts occupations",2,Major group,"Full-time, year-round",No,S2412,88669,797
+State,Wisconsin,55,2024,Women,1,"Management, business, science, and arts occupations",2,Major group,"Full-time, year-round",No,S2412,67747,515
+State,Wisconsin,55,2024,Total,3,"Management, business, and financial occupations",3,Subgroup,"Full-time, year-round",Yes,S2412,82890,781
+State,Wisconsin,55,2024,Men,2,"Management, business, and financial occupations",3,Subgroup,"Full-time, year-round",No,S2412,93670,1362
+State,Wisconsin,55,2024,Women,1,"Management, business, and financial occupations",3,Subgroup,"Full-time, year-round",No,S2412,72756,697
+State,Wisconsin,55,2024,Total,3,Management occupations,4,Detail,"Full-time, year-round",Yes,S2412,87301,881
+State,Wisconsin,55,2024,Men,2,Management occupations,4,Detail,"Full-time, year-round",No,S2412,97752,1528
+State,Wisconsin,55,2024,Women,1,Management occupations,4,Detail,"Full-time, year-round",No,S2412,75053,1039
+State,Wisconsin,55,2024,Total,3,Business and financial operations occupations,5,Detail,"Full-time, year-round",Yes,S2412,76063,1026
+State,Wisconsin,55,2024,Men,2,Business and financial operations occupations,5,Detail,"Full-time, year-round",No,S2412,85583,1840
+State,Wisconsin,55,2024,Women,1,Business and financial operations occupations,5,Detail,"Full-time, year-round",No,S2412,70048,1018
+State,Wisconsin,55,2024,Total,3,"Computer, engineering, and science occupations",6,Subgroup,"Full-time, year-round",Yes,S2412,87169,750
+State,Wisconsin,55,2024,Men,2,"Computer, engineering, and science occupations",6,Subgroup,"Full-time, year-round",No,S2412,91510,749
+State,Wisconsin,55,2024,Women,1,"Computer, engineering, and science occupations",6,Subgroup,"Full-time, year-round",No,S2412,76145,1385
+State,Wisconsin,55,2024,Total,3,Computer and mathematical occupations,7,Detail,"Full-time, year-round",Yes,S2412,92757,1315
+State,Wisconsin,55,2024,Men,2,Computer and mathematical occupations,7,Detail,"Full-time, year-round",No,S2412,97181,1943
+State,Wisconsin,55,2024,Women,1,Computer and mathematical occupations,7,Detail,"Full-time, year-round",No,S2412,84481,2696
+State,Wisconsin,55,2024,Total,3,Architecture and engineering occupations,8,Detail,"Full-time, year-round",Yes,S2412,88425,1597
+State,Wisconsin,55,2024,Men,2,Architecture and engineering occupations,8,Detail,"Full-time, year-round",No,S2412,91172,955
+State,Wisconsin,55,2024,Women,1,Architecture and engineering occupations,8,Detail,"Full-time, year-round",No,S2412,76204,2380
+State,Wisconsin,55,2024,Total,3,"Life, physical, and social science occupations",9,Detail,"Full-time, year-round",Yes,S2412,68727,1475
+State,Wisconsin,55,2024,Men,2,"Life, physical, and social science occupations",9,Detail,"Full-time, year-round",No,S2412,71762,2087
+State,Wisconsin,55,2024,Women,1,"Life, physical, and social science occupations",9,Detail,"Full-time, year-round",No,S2412,65753,2312
+State,Wisconsin,55,2024,Total,3,"Education, legal, community service, arts, and media occupations",10,Subgroup,"Full-time, year-round",Yes,S2412,60217,429
+State,Wisconsin,55,2024,Men,2,"Education, legal, community service, arts, and media occupations",10,Subgroup,"Full-time, year-round",No,S2412,68553,1588
+State,Wisconsin,55,2024,Women,1,"Education, legal, community service, arts, and media occupations",10,Subgroup,"Full-time, year-round",No,S2412,56644,555
+State,Wisconsin,55,2024,Total,3,Community and social service occupations,11,Detail,"Full-time, year-round",Yes,S2412,56764,777
+State,Wisconsin,55,2024,Men,2,Community and social service occupations,11,Detail,"Full-time, year-round",No,S2412,59497,2268
+State,Wisconsin,55,2024,Women,1,Community and social service occupations,11,Detail,"Full-time, year-round",No,S2412,56087,936
+State,Wisconsin,55,2024,Total,3,Legal occupations,12,Detail,"Full-time, year-round",Yes,S2412,92953,7504
+State,Wisconsin,55,2024,Men,2,Legal occupations,12,Detail,"Full-time, year-round",No,S2412,142414,11943
+State,Wisconsin,55,2024,Women,1,Legal occupations,12,Detail,"Full-time, year-round",No,S2412,67686,2991
+State,Wisconsin,55,2024,Total,3,"Educational instruction, and library occupations",13,Detail,"Full-time, year-round",Yes,S2412,58575,712
+State,Wisconsin,55,2024,Men,2,"Educational instruction, and library occupations",13,Detail,"Full-time, year-round",No,S2412,65821,1314
+State,Wisconsin,55,2024,Women,1,"Educational instruction, and library occupations",13,Detail,"Full-time, year-round",No,S2412,55783,638
+State,Wisconsin,55,2024,Total,3,"Arts, design, entertainment, sports, and media occupations",14,Detail,"Full-time, year-round",Yes,S2412,63557,2602
+State,Wisconsin,55,2024,Men,2,"Arts, design, entertainment, sports, and media occupations",14,Detail,"Full-time, year-round",No,S2412,69347,3146
+State,Wisconsin,55,2024,Women,1,"Arts, design, entertainment, sports, and media occupations",14,Detail,"Full-time, year-round",No,S2412,56808,2329
+State,Wisconsin,55,2024,Total,3,Healthcare practitioners and technical occupations,15,Subgroup,"Full-time, year-round",Yes,S2412,78087,867
+State,Wisconsin,55,2024,Men,2,Healthcare practitioners and technical occupations,15,Subgroup,"Full-time, year-round",No,S2412,108443,5044
+State,Wisconsin,55,2024,Women,1,Healthcare practitioners and technical occupations,15,Subgroup,"Full-time, year-round",No,S2412,74030,913
+State,Wisconsin,55,2024,Total,3,Health diagnosing and treating practitioners and other technical occupations,16,Detail,"Full-time, year-round",Yes,S2412,87659,1411
+State,Wisconsin,55,2024,Men,2,Health diagnosing and treating practitioners and other technical occupations,16,Detail,"Full-time, year-round",No,S2412,141872,7390
+State,Wisconsin,55,2024,Women,1,Health diagnosing and treating practitioners and other technical occupations,16,Detail,"Full-time, year-round",No,S2412,82712,1076
+State,Wisconsin,55,2024,Total,3,Health technologists and technicians,17,Detail,"Full-time, year-round",Yes,S2412,52448,1158
+State,Wisconsin,55,2024,Men,2,Health technologists and technicians,17,Detail,"Full-time, year-round",No,S2412,63632,3668
+State,Wisconsin,55,2024,Women,1,Health technologists and technicians,17,Detail,"Full-time, year-round",No,S2412,50792,1176
+State,Wisconsin,55,2024,Total,3,Service occupations,18,Major group,"Full-time, year-round",Yes,S2412,40432,348
+State,Wisconsin,55,2024,Men,2,Service occupations,18,Major group,"Full-time, year-round",No,S2412,47942,820
+State,Wisconsin,55,2024,Women,1,Service occupations,18,Major group,"Full-time, year-round",No,S2412,36189,367
+State,Wisconsin,55,2024,Total,3,Healthcare support occupations,19,Subgroup,"Full-time, year-round",Yes,S2412,38780,643
+State,Wisconsin,55,2024,Men,2,Healthcare support occupations,19,Subgroup,"Full-time, year-round",No,S2412,41801,867
+State,Wisconsin,55,2024,Women,1,Healthcare support occupations,19,Subgroup,"Full-time, year-round",No,S2412,38124,677
+State,Wisconsin,55,2024,Total,3,Protective service occupations,20,Subgroup,"Full-time, year-round",Yes,S2412,74406,1704
+State,Wisconsin,55,2024,Men,2,Protective service occupations,20,Subgroup,"Full-time, year-round",No,S2412,77838,1485
+State,Wisconsin,55,2024,Women,1,Protective service occupations,20,Subgroup,"Full-time, year-round",No,S2412,62184,2175
+State,Wisconsin,55,2024,Total,3,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,"Full-time, year-round",Yes,S2412,58066,3744
+State,Wisconsin,55,2024,Men,2,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,"Full-time, year-round",No,S2412,63544,4156
+State,Wisconsin,55,2024,Women,1,"Firefighting and prevention, and other protective service workers including supervisors",21,Detail,"Full-time, year-round",No,S2412,48610,2787
+State,Wisconsin,55,2024,Total,3,Law enforcement workers including supervisors,22,Detail,"Full-time, year-round",Yes,S2412,78950,1368
+State,Wisconsin,55,2024,Men,2,Law enforcement workers including supervisors,22,Detail,"Full-time, year-round",No,S2412,80544,1538
+State,Wisconsin,55,2024,Women,1,Law enforcement workers including supervisors,22,Detail,"Full-time, year-round",No,S2412,72433,2662
+State,Wisconsin,55,2024,Total,3,Food preparation and serving related occupations,23,Subgroup,"Full-time, year-round",Yes,S2412,31753,528
+State,Wisconsin,55,2024,Men,2,Food preparation and serving related occupations,23,Subgroup,"Full-time, year-round",No,S2412,33394,1349
+State,Wisconsin,55,2024,Women,1,Food preparation and serving related occupations,23,Subgroup,"Full-time, year-round",No,S2412,30367,804
+State,Wisconsin,55,2024,Total,3,Building and grounds cleaning and maintenance occupations,24,Subgroup,"Full-time, year-round",Yes,S2412,40424,662
+State,Wisconsin,55,2024,Men,2,Building and grounds cleaning and maintenance occupations,24,Subgroup,"Full-time, year-round",No,S2412,44453,1015
+State,Wisconsin,55,2024,Women,1,Building and grounds cleaning and maintenance occupations,24,Subgroup,"Full-time, year-round",No,S2412,33204,908
+State,Wisconsin,55,2024,Total,3,Personal care and service occupations,25,Subgroup,"Full-time, year-round",Yes,S2412,36667,963
+State,Wisconsin,55,2024,Men,2,Personal care and service occupations,25,Subgroup,"Full-time, year-round",No,S2412,43951,2405
+State,Wisconsin,55,2024,Women,1,Personal care and service occupations,25,Subgroup,"Full-time, year-round",No,S2412,35443,931
+State,Wisconsin,55,2024,Total,3,Sales and office occupations,26,Major group,"Full-time, year-round",Yes,S2412,51796,300
+State,Wisconsin,55,2024,Men,2,Sales and office occupations,26,Major group,"Full-time, year-round",No,S2412,62763,967
+State,Wisconsin,55,2024,Women,1,Sales and office occupations,26,Major group,"Full-time, year-round",No,S2412,47301,315
+State,Wisconsin,55,2024,Total,3,Sales and related occupations,27,Subgroup,"Full-time, year-round",Yes,S2412,61218,640
+State,Wisconsin,55,2024,Men,2,Sales and related occupations,27,Subgroup,"Full-time, year-round",No,S2412,71272,1242
+State,Wisconsin,55,2024,Women,1,Sales and related occupations,27,Subgroup,"Full-time, year-round",No,S2412,47972,1062
+State,Wisconsin,55,2024,Total,3,Office and administrative support occupations,28,Subgroup,"Full-time, year-round",Yes,S2412,48578,268
+State,Wisconsin,55,2024,Men,2,Office and administrative support occupations,28,Subgroup,"Full-time, year-round",No,S2412,54048,795
+State,Wisconsin,55,2024,Women,1,Office and administrative support occupations,28,Subgroup,"Full-time, year-round",No,S2412,47144,317
+State,Wisconsin,55,2024,Total,3,"Natural resources, construction, and maintenance occupations",29,Major group,"Full-time, year-round",Yes,S2412,60526,387
+State,Wisconsin,55,2024,Men,2,"Natural resources, construction, and maintenance occupations",29,Major group,"Full-time, year-round",No,S2412,61064,388
+State,Wisconsin,55,2024,Women,1,"Natural resources, construction, and maintenance occupations",29,Major group,"Full-time, year-round",No,S2412,43008,1672
+State,Wisconsin,55,2024,Total,3,"Farming, fishing, and forestry occupations",30,Subgroup,"Full-time, year-round",Yes,S2412,42516,1057
+State,Wisconsin,55,2024,Men,2,"Farming, fishing, and forestry occupations",30,Subgroup,"Full-time, year-round",No,S2412,44489,1130
+State,Wisconsin,55,2024,Women,1,"Farming, fishing, and forestry occupations",30,Subgroup,"Full-time, year-round",No,S2412,34254,2318
+State,Wisconsin,55,2024,Total,3,Construction and extraction occupations,31,Subgroup,"Full-time, year-round",Yes,S2412,62013,509
+State,Wisconsin,55,2024,Men,2,Construction and extraction occupations,31,Subgroup,"Full-time, year-round",No,S2412,62226,517
+State,Wisconsin,55,2024,Women,1,Construction and extraction occupations,31,Subgroup,"Full-time, year-round",No,S2412,49086,4343
+State,Wisconsin,55,2024,Total,3,"Installation, maintenance, and repair occupations",32,Subgroup,"Full-time, year-round",Yes,S2412,61430,603
+State,Wisconsin,55,2024,Men,2,"Installation, maintenance, and repair occupations",32,Subgroup,"Full-time, year-round",No,S2412,61735,614
+State,Wisconsin,55,2024,Women,1,"Installation, maintenance, and repair occupations",32,Subgroup,"Full-time, year-round",No,S2412,52453,2874
+State,Wisconsin,55,2024,Total,3,"Production, transportation, and material moving occupations",33,Major group,"Full-time, year-round",Yes,S2412,50669,302
+State,Wisconsin,55,2024,Men,2,"Production, transportation, and material moving occupations",33,Major group,"Full-time, year-round",No,S2412,53654,377
+State,Wisconsin,55,2024,Women,1,"Production, transportation, and material moving occupations",33,Major group,"Full-time, year-round",No,S2412,41731,333
+State,Wisconsin,55,2024,Total,3,Production occupations,34,Subgroup,"Full-time, year-round",Yes,S2412,51406,414
+State,Wisconsin,55,2024,Men,2,Production occupations,34,Subgroup,"Full-time, year-round",No,S2412,54780,524
+State,Wisconsin,55,2024,Women,1,Production occupations,34,Subgroup,"Full-time, year-round",No,S2412,42535,499
+State,Wisconsin,55,2024,Total,3,Transportation occupations,35,Subgroup,"Full-time, year-round",Yes,S2412,60450,709
+State,Wisconsin,55,2024,Men,2,Transportation occupations,35,Subgroup,"Full-time, year-round",No,S2412,61540,679
+State,Wisconsin,55,2024,Women,1,Transportation occupations,35,Subgroup,"Full-time, year-round",No,S2412,45015,2028
+State,Wisconsin,55,2024,Total,3,Material moving occupations,36,Subgroup,"Full-time, year-round",Yes,S2412,43165,481
+State,Wisconsin,55,2024,Men,2,Material moving occupations,36,Subgroup,"Full-time, year-round",No,S2412,45194,645
+State,Wisconsin,55,2024,Women,1,Material moving occupations,36,Subgroup,"Full-time, year-round",No,S2412,38235,942
